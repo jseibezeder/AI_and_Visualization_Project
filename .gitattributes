@@ -3,9 +3,9 @@
 *.safetensors filter=lfs diff=lfs merge=lfs -text
 
 # Preserve upstream files byte-for-byte across operating systems.
-data/bloodmnist.npz -text
-models/resnet18/models.py -text
-models/**/LICENSE -text
-models/vit/UPSTREAM_README.md -text
-models/vit/config.json -text
-models/vit/preprocessor_config.json -text
+Phase1/data/bloodmnist.npz -text
+Phase1/models/resnet18/models.py -text
+Phase1/models/**/LICENSE -text
+Phase1/models/vit/UPSTREAM_README.md -text
+Phase1/models/vit/config.json -text
+Phase1/models/vit/preprocessor_config.json -text

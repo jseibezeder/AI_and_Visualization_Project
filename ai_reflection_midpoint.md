@@ -1,3 +1,5 @@
+AI-aided pair: Viktor Szolga (K12219271) and Tobias Halmdienst (k12215223).
+
 # Documentation of AI use
 
 After agreeing on the dataset and model we tackled the task by opening a brain storming session with ChatGPT-6 on high reasoning level. We let the LLM generate ideas on what to explore in the given black box setting. We prompted the model as follows:
@@ -35,3 +37,19 @@ Because both of us are not well versed in the medical domain, we relied on ChatG
 We observed that the AI-assisted analysis results in a lot of hard to read and interpret plots, and the AI's do not have a sense of whether visualization generally contribute something new to a analysis or whether they just package the same data in 5 different ways.
 
 From this experiment, it that AI and Coding Agents can be used especially for fast prototyping, while the final decision of what experiment and visualization is worthwhile keeping can, at the current moment in time, not be delegated to GenAI if insightful results are wished for.
+
+## Additional prompt examples
+
+Choosing the confidence-analysis direction ([conversation](ai-interactions/phase-1/chatgpt/02-confidence-and-high-confidence-errors.md)):
+
+> we want to do confidence analysis which methods fit the dataset and task at hand
+
+Questioning redundant visualizations ([conversation](ai-interactions/phase-1/pi/03-error-analysis-and-scope.md)):
+
+> would you say the 4 different plots for stability analysis contribute something or are they just repackaging the same information?
+
+Questioning the reliability of the PCA decision regions ([conversation](ai-interactions/phase-1/pi/04-visualization-and-pca-checks.md)):
+
+> hm sad i really like the pca plot with the decision boundaries but it seems to be very unreliable...
+
+The [interaction records](ai-interactions/README.md) contain the prompts and assistant replies, including the brainstorming and presentation meta-prompting examples quoted above.

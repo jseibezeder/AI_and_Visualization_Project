@@ -1,0 +1,2381 @@
+{
+  "cutoff_utc": "2026-11-10T22:58:09.757Z",
+  "cutoff_event": "Completion of presentation_view_2.ipynb, commit 907221f",
+  "records": [
+    {
+      "file": "ai-interactions/phase-1/chatgpt/01-black-box-experimental-plan.md",
+      "title": "Black-box brainstorming, experimental plan and interpretation",
+      "source": "ChatGPT conversation `6aeb1e63-e8c8-83ed-9d2c-26109dd781d4`, Explore Model Behavior",
+      "messages": [
+        {
+          "id": "5267f942-9db0-4aa6-9370-f1c7ce9cb74e",
+          "role": "user",
+          "timestamp": "2026-11-04T12:02:21.752Z",
+          "source_text_sha256": "b9584faef03af7aa7552703dabe0451d170aeec235e471cb37be91864b83fb9e",
+          "record_text_sha256": "b9584faef03af7aa7552703dabe0451d170aeec235e471cb37be91864b83fb9e"
+        },
+        {
+          "id": "b3ee2dfd-6def-4255-9bb8-695348ba8a2f",
+          "role": "assistant",
+          "timestamp": "2026-11-04T12:02:50.861Z",
+          "source_text_sha256": "df1642fc13eee75b3308221238b39fa39907d4ed54e61bedba96e8b7586a50e9",
+          "record_text_sha256": "df1642fc13eee75b3308221238b39fa39907d4ed54e61bedba96e8b7586a50e9"
+        },
+        {
+          "id": "82734c1e-c9d6-4472-a186-d36256e8c3b4",
+          "role": "assistant",
+          "timestamp": "2026-11-04T12:03:21.060Z",
+          "source_text_sha256": "b075af0881aaf5c2a339739948a33ff0e66231ce2e8a02e9f2282fcfff620729",
+          "record_text_sha256": "b075af0881aaf5c2a339739948a33ff0e66231ce2e8a02e9f2282fcfff620729"
+        },
+        {
+          "id": "77383cf2-1588-402d-8ce3-31f409bcb6fd",
+          "role": "user",
+          "timestamp": "2026-11-05T14:54:03.402Z",
+          "source_text_sha256": "9f2ea4399de96fff7fa5fac4a4ec031dcdf995ea6fbd9a341c3c5af8eff84e52",
+          "record_text_sha256": "9f2ea4399de96fff7fa5fac4a4ec031dcdf995ea6fbd9a341c3c5af8eff84e52"
+        },
+        {
+          "id": "68863672-ef8e-4b9d-8ceb-be6a812b1a7a",
+          "role": "assistant",
+          "timestamp": "2026-11-05T14:54:13.863Z",
+          "source_text_sha256": "6fc4c64adc011794692b00cf44e1c088495d843e955e362e7681f3aca7064c8e",
+          "record_text_sha256": "6fc4c64adc011794692b00cf44e1c088495d843e955e362e7681f3aca7064c8e"
+        },
+        {
+          "id": "f2d3e314-9a28-4a6e-8e62-f593258f3d8a",
+          "role": "assistant",
+          "timestamp": "2026-11-05T14:55:09.367Z",
+          "source_text_sha256": "8ffba99739b28dfb5ebfb89b31b9916a4c6053f1a6d31500d212e3e69663fabd",
+          "record_text_sha256": "8ffba99739b28dfb5ebfb89b31b9916a4c6053f1a6d31500d212e3e69663fabd"
+        },
+        {
+          "id": "1494ff90-ae48-46cd-b772-0aecacbfa544",
+          "role": "user",
+          "timestamp": "2026-11-08T15:03:30.172Z",
+          "source_text_sha256": "85b97fb3f736cd1df2a16605a675048cd97d1436f156e3d0f394bc2a2513aef3",
+          "record_text_sha256": "85b97fb3f736cd1df2a16605a675048cd97d1436f156e3d0f394bc2a2513aef3"
+        },
+        {
+          "id": "7d22d8fa-0ba5-4cfe-a618-88a2734bde4b",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:03:37.481Z",
+          "source_text_sha256": "18182fd2fe0545f9f752d94c4b2850796d501b9c13a90cbb1b4de4c6efc68a87",
+          "record_text_sha256": "18182fd2fe0545f9f752d94c4b2850796d501b9c13a90cbb1b4de4c6efc68a87"
+        },
+        {
+          "id": "20ac29c8-72cb-4270-9c00-ab14cdb1b976",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:04:26.271Z",
+          "source_text_sha256": "b7cea53882eb9b391f12bdbddb5e1835d809e3cc18de52e6e972a6b263f2d821",
+          "record_text_sha256": "b7cea53882eb9b391f12bdbddb5e1835d809e3cc18de52e6e972a6b263f2d821"
+        },
+        {
+          "id": "d22d4a6a-f6cf-49d3-9d1f-142183d3eaf8",
+          "role": "user",
+          "timestamp": "2026-11-08T15:12:02.940Z",
+          "source_text_sha256": "79ead078a6ce918f66c4d05454844dac5a3dfa1b2688ab0a5630160ff0ff4568",
+          "record_text_sha256": "79ead078a6ce918f66c4d05454844dac5a3dfa1b2688ab0a5630160ff0ff4568"
+        },
+        {
+          "id": "2b51bfc7-5fd6-48fd-806b-8733c3a8ba86",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:12:20.121Z",
+          "source_text_sha256": "731f7bcf58ac4c128d0d883c931cb0d43d934709512d5f7bd2c354981d1839f2",
+          "record_text_sha256": "731f7bcf58ac4c128d0d883c931cb0d43d934709512d5f7bd2c354981d1839f2"
+        },
+        {
+          "id": "77dd3566-29bd-49bc-b02b-8cf5c3b75561",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:13:34.222Z",
+          "source_text_sha256": "2d05079680b2951b2382d61a4243adf38bc23d758d0e32da49afa2ad73faf563",
+          "record_text_sha256": "2d05079680b2951b2382d61a4243adf38bc23d758d0e32da49afa2ad73faf563"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/chatgpt/02-confidence-and-high-confidence-errors.md",
+      "title": "Choosing confidence analysis and investigating confident mistakes",
+      "source": "ChatGPT conversation `6af094a1-545c-83eb-819d-4ea759c6fa6d`, Suggest Experiments",
+      "messages": [
+        {
+          "id": "6ec2c2bb-a3d2-469c-98e2-c104055e2042",
+          "role": "user",
+          "timestamp": "2026-11-08T15:38:57.616Z",
+          "source_text_sha256": "9972ed784b00e857b8c3a025d1c8560092911fd37eea11e01f04a83a1a81582a",
+          "record_text_sha256": "9972ed784b00e857b8c3a025d1c8560092911fd37eea11e01f04a83a1a81582a"
+        },
+        {
+          "id": "288ee766-5a5b-4483-b21c-ae2b805242cb",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:39:28.895Z",
+          "source_text_sha256": "55fd124a0f9e1fb69109b39530f8ed4d758cc7d85b0c5a98e387568231194f50",
+          "record_text_sha256": "01e32be89c090e7b72b4b85cd6ffd96c474c203a4ac2793e14729ab78c706d5f"
+        },
+        {
+          "id": "65ba4680-3eac-47eb-ac1e-7f7d7d80e3a8",
+          "role": "user",
+          "timestamp": "2026-11-08T16:01:35.805Z",
+          "source_text_sha256": "8bef969cfbd2bbe47c9eb31bcf6a0239c6ff546becdd8dd59a62f4a84c302924",
+          "record_text_sha256": "8bef969cfbd2bbe47c9eb31bcf6a0239c6ff546becdd8dd59a62f4a84c302924"
+        },
+        {
+          "id": "7568cd3b-b800-485f-b732-fc4acb4b7500",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:01:49.027Z",
+          "source_text_sha256": "c5ad639ca943380d89fd32000e2d948f5aec04e400f75baa54bb21cf3f5b1d15",
+          "record_text_sha256": "c5ad639ca943380d89fd32000e2d948f5aec04e400f75baa54bb21cf3f5b1d15"
+        },
+        {
+          "id": "be568d75-8024-4779-a6c0-e66bbb645f00",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:02:00.669Z",
+          "source_text_sha256": "f747ced4655cf4498dded4d40e61643ad20d3f54d98bc455dc97fa625a561c96",
+          "record_text_sha256": "21819b10bc59d654aa9dc88264752d739124420a8af536258e978bc7db8a005b"
+        },
+        {
+          "id": "92a96c5d-c8bd-4761-860f-ce3e1c0bcba7",
+          "role": "user",
+          "timestamp": "2026-11-08T16:35:33.698Z",
+          "source_text_sha256": "3beca2ed182d69d17dcb65e6521f3e61a7ba7d46743228fc562fd8e102d04673",
+          "record_text_sha256": "3beca2ed182d69d17dcb65e6521f3e61a7ba7d46743228fc562fd8e102d04673"
+        },
+        {
+          "id": "c4e0cbbd-a7a0-4582-8e03-a75d32bab012",
+          "role": "user",
+          "timestamp": "2026-11-08T16:35:44.433Z",
+          "source_text_sha256": "53fb8c5cdfcfc7bc05e2f17fa0c7217fc1286592b1861a8d7cb91bfb967f9cbb",
+          "record_text_sha256": "53fb8c5cdfcfc7bc05e2f17fa0c7217fc1286592b1861a8d7cb91bfb967f9cbb"
+        },
+        {
+          "id": "6c816056-17d8-4631-9d88-c4a1ad5c8ea3",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:36:02.448Z",
+          "source_text_sha256": "187a8fd341a290b5cce8027a79e0b3a640890336dfb6348cfd8bb6ec7099f36a",
+          "record_text_sha256": "187a8fd341a290b5cce8027a79e0b3a640890336dfb6348cfd8bb6ec7099f36a"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/chatgpt/03-critical-review.md",
+      "title": "Deciding which investigations and visualizations to retain",
+      "source": "ChatGPT conversation `6af1ccaa-07b0-83ed-b7bb-21aa762c9a5b`, Review HeuVik2 Findings",
+      "messages": [
+        {
+          "id": "bbb210c7-6e2d-4931-8e79-61f781f238ce",
+          "role": "user",
+          "timestamp": "2026-11-09T13:38:24.828Z",
+          "source_text_sha256": "e7990c6224a0c860e43ea9631de1f9dfab2d5b7494c3c292b2c22f00cba683b1",
+          "record_text_sha256": "e7990c6224a0c860e43ea9631de1f9dfab2d5b7494c3c292b2c22f00cba683b1"
+        },
+        {
+          "id": "58b6ed22-7367-4291-ab5c-d2887f778bbb",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:38:31.405Z",
+          "source_text_sha256": "efbccc0f3c68c6d7541dff083358f9ef059d5aa0cba33ebf2b27cc9cc6d8b21a",
+          "record_text_sha256": "efbccc0f3c68c6d7541dff083358f9ef059d5aa0cba33ebf2b27cc9cc6d8b21a"
+        },
+        {
+          "id": "a708a5b4-1f0c-488c-991d-357a92895a86",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:39:38.845Z",
+          "source_text_sha256": "59e34905b0660bb20e78887522de165000cab42479ec442135f7f7b61216740a",
+          "record_text_sha256": "59e34905b0660bb20e78887522de165000cab42479ec442135f7f7b61216740a"
+        },
+        {
+          "id": "69a3d80d-99a6-4b0e-9ab3-b1889869e1e8",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:48:01.856Z",
+          "source_text_sha256": "7f1e6d462bda5106736cb1ac9dc979b91ab59f842c18e0d8b59566dc87edcc4f",
+          "record_text_sha256": "7f1e6d462bda5106736cb1ac9dc979b91ab59f842c18e0d8b59566dc87edcc4f"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/chatgpt/04-class-confusion-review.md",
+      "title": "Reviewing the immature-granulocyte and neutrophil investigation",
+      "source": "ChatGPT conversation `6af25656-3c40-83eb-9608-3ac64384c9ac`, Clarify Branch Review",
+      "messages": [
+        {
+          "id": "baa15863-20a7-4e7b-bc4b-94b114da762d",
+          "role": "user",
+          "timestamp": "2026-11-10T00:15:26.118Z",
+          "source_text_sha256": "97079bc2f018cfac29f587256dcc9bedfb62dc4103fb971485cfdc64a0c4a07d",
+          "record_text_sha256": "97079bc2f018cfac29f587256dcc9bedfb62dc4103fb971485cfdc64a0c4a07d"
+        },
+        {
+          "id": "5c604270-1881-45cb-b9f5-b08a14df96b4",
+          "role": "assistant",
+          "timestamp": "2026-11-10T00:15:33.759Z",
+          "source_text_sha256": "b9cdf6d38feb6e0242e583f547e2ac0f5d7a564f05e02faca7c078b0dec8d8a5",
+          "record_text_sha256": "b9cdf6d38feb6e0242e583f547e2ac0f5d7a564f05e02faca7c078b0dec8d8a5"
+        },
+        {
+          "id": "d637419b-3f12-4934-be1c-df335deebf4a",
+          "role": "assistant",
+          "timestamp": "2026-11-10T00:17:45.184Z",
+          "source_text_sha256": "72ef445ad462728087aa2564c664721bd44696be6ed2eefe20eba2f74448da15",
+          "record_text_sha256": "72ef445ad462728087aa2564c664721bd44696be6ed2eefe20eba2f74448da15"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/chatgpt/05-agent-prompt-refinement.md",
+      "title": "Rejecting an oversized agent prompt and narrowing the task",
+      "source": "ChatGPT conversation `6af28129-a810-83ed-974b-e21f7b37bd53`, Write Coding Agent Prompt",
+      "messages": [
+        {
+          "id": "51bad951-74a2-476a-b32f-15b9d85ea50c",
+          "role": "user",
+          "timestamp": "2026-11-10T02:28:01.713Z",
+          "source_text_sha256": "28791eefa3989c302626c3c3ae55cac45dd9429f1725711e34909f28ef0d0294",
+          "record_text_sha256": "28791eefa3989c302626c3c3ae55cac45dd9429f1725711e34909f28ef0d0294"
+        },
+        {
+          "id": "ed7de6cb-65dd-4753-9cf4-e491d0b82c3e",
+          "role": "assistant",
+          "timestamp": "2026-11-10T02:28:04.236Z",
+          "source_text_sha256": "121815de475f27a80d7f54998b11890ac7ea00474fecaccc6d7fddf7cd25f53a",
+          "record_text_sha256": "121815de475f27a80d7f54998b11890ac7ea00474fecaccc6d7fddf7cd25f53a"
+        },
+        {
+          "id": "fcee5fbc-1712-4dfc-a3bd-986375a93f4f",
+          "role": "assistant",
+          "timestamp": "2026-11-10T02:29:01.583Z",
+          "source_text_sha256": "e6182d4326c64fb6b611e87fa574fbdddd524e7e04397e746bb1f4a0a7f06f18",
+          "record_text_sha256": "e6182d4326c64fb6b611e87fa574fbdddd524e7e04397e746bb1f4a0a7f06f18"
+        },
+        {
+          "id": "bbb21ed6-3621-4952-b5ba-8dc26f69185e",
+          "role": "user",
+          "timestamp": "2026-11-10T02:36:22.368Z",
+          "source_text_sha256": "92cc998537bc7211a0a4f52243e1c417a7bce0977b71b5d90ecc0653eb3cff4a",
+          "record_text_sha256": "6c65ce9d884641f04dcad9574f0f792a47ac9224ee909a9c6dd2c6c013bf7312"
+        },
+        {
+          "id": "017dc5e8-1331-4753-887b-8fbcfcc1dfe3",
+          "role": "assistant",
+          "timestamp": "2026-11-10T02:36:23.863Z",
+          "source_text_sha256": "54af7ff11da340070cfd076e4a2cebe7940a52c2b1b5b6e27f38d71ecaf5c73b",
+          "record_text_sha256": "54af7ff11da340070cfd076e4a2cebe7940a52c2b1b5b6e27f38d71ecaf5c73b"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/chatgpt/06-methodological-walkthrough.md",
+      "title": "Understanding the findings and training/preprocessing confounds",
+      "source": "ChatGPT conversation `6af2f7e9-b690-83eb-aa5a-3e8fb06ed737`, Review HeuVik2 Branch",
+      "messages": [
+        {
+          "id": "0eca30c4-2d88-4a7f-a5d7-611a26e5ae47",
+          "role": "user",
+          "timestamp": "2026-11-10T10:54:58.569Z",
+          "source_text_sha256": "6a76ff664784f588aae3ecb1cacb68b6b5e1c2506d09285d7a5baf54910e1a13",
+          "record_text_sha256": "6a76ff664784f588aae3ecb1cacb68b6b5e1c2506d09285d7a5baf54910e1a13"
+        },
+        {
+          "id": "a5528918-2a11-483e-b300-f591b9035339",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:55:07.322Z",
+          "source_text_sha256": "52daffb1293b71b996bb88ed14a9008a35fd175fe055d7bca0cb13d0fcb0fc35",
+          "record_text_sha256": "52daffb1293b71b996bb88ed14a9008a35fd175fe055d7bca0cb13d0fcb0fc35"
+        },
+        {
+          "id": "e2c66798-4ce9-44af-a1c1-505fd67f6aab",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:56:02.147Z",
+          "source_text_sha256": "c630d1c76a86775709370cb8b127a930369bc8d37d2b2a49cb4f67c11e32bb14",
+          "record_text_sha256": "c630d1c76a86775709370cb8b127a930369bc8d37d2b2a49cb4f67c11e32bb14"
+        },
+        {
+          "id": "d8770d97-eae8-409b-8900-b21cc80007f9",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:56:35.727Z",
+          "source_text_sha256": "b1a979cd4a3f1ae1abe0c9ec7099a829d1d1ca4d16a535c0724f33630d5c454d",
+          "record_text_sha256": "b1a979cd4a3f1ae1abe0c9ec7099a829d1d1ca4d16a535c0724f33630d5c454d"
+        },
+        {
+          "id": "997faed5-35a6-40e3-a5a6-5f84701c3b0a",
+          "role": "user",
+          "timestamp": "2026-11-10T11:02:45.294Z",
+          "source_text_sha256": "e533fa21ada46b8d879e8e354b6a59e6e89186a5d6e6d807a71822cd6721f43a",
+          "record_text_sha256": "e533fa21ada46b8d879e8e354b6a59e6e89186a5d6e6d807a71822cd6721f43a"
+        },
+        {
+          "id": "56040630-0646-44d2-9535-edd8fc177595",
+          "role": "assistant",
+          "timestamp": "2026-11-10T11:02:54.174Z",
+          "source_text_sha256": "520a620b5abc9fb4511790e69a69af981d1dd6f27acb7cba8c9b35c62ce77ec5",
+          "record_text_sha256": "520a620b5abc9fb4511790e69a69af981d1dd6f27acb7cba8c9b35c62ce77ec5"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/chatgpt/07-presentation-storyline.md",
+      "title": "From analysis review to the midpoint presentation specification",
+      "source": "ChatGPT conversation `6af359c2-5c28-83eb-b442-1454b6e56304`, Analysis review",
+      "messages": [
+        {
+          "id": "22b26e6b-27c2-4804-8f6c-1c47966e80fb",
+          "role": "user",
+          "timestamp": "2026-11-10T17:52:06.321Z",
+          "source_text_sha256": "bac23df1778a8d54df57e31163d54fdd35fb43ad80c4896a34ff3f880e572b53",
+          "record_text_sha256": "bac23df1778a8d54df57e31163d54fdd35fb43ad80c4896a34ff3f880e572b53"
+        },
+        {
+          "id": "34d5dfe8-63fc-488d-b779-0c6a42f16967",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:52:11.978Z",
+          "source_text_sha256": "f8abb85f9ec1b880028c31411e0ab67ab791af2fd2b1f1da54a6088203226b54",
+          "record_text_sha256": "f8abb85f9ec1b880028c31411e0ab67ab791af2fd2b1f1da54a6088203226b54"
+        },
+        {
+          "id": "22a5d68b-8b10-43df-88fe-1d1a936ed98b",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:55:24.907Z",
+          "source_text_sha256": "78967db4c213419fce63cedf14c124668f8e5bb3643a2e1362a7e62e3065467a",
+          "record_text_sha256": "78967db4c213419fce63cedf14c124668f8e5bb3643a2e1362a7e62e3065467a"
+        },
+        {
+          "id": "ced704d9-fe16-4e41-be87-b353509f2ba3",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:52:53.758Z",
+          "source_text_sha256": "1e55fec1ef18662e2cfe02e45710a0a15a1fffe926717632d5a3ff65995070c8",
+          "record_text_sha256": "1e55fec1ef18662e2cfe02e45710a0a15a1fffe926717632d5a3ff65995070c8"
+        },
+        {
+          "id": "db7ea625-9227-4946-97b1-d096427a3fb7",
+          "role": "user",
+          "timestamp": "2026-11-10T21:49:21.290Z",
+          "source_text_sha256": "0a13800d71b6b9dfdf92cadd3ff3383d31eb73e7caba2e4f1a8175efc06d3b73",
+          "record_text_sha256": "0a13800d71b6b9dfdf92cadd3ff3383d31eb73e7caba2e4f1a8175efc06d3b73"
+        },
+        {
+          "id": "e97b4b0a-773d-40f5-a98c-fac4865be360",
+          "role": "assistant",
+          "timestamp": "2026-11-10T21:49:27.073Z",
+          "source_text_sha256": "c701588939314202fc016471f726c417fc86e5a6fcd71721f948a37642a44b05",
+          "record_text_sha256": "c701588939314202fc016471f726c417fc86e5a6fcd71721f948a37642a44b05"
+        },
+        {
+          "id": "642d57b2-f38c-4d4b-a118-f298538d32ca",
+          "role": "assistant",
+          "timestamp": "2026-11-10T21:51:07.025Z",
+          "source_text_sha256": "1f4d3fa6492cf059ea9cceebe42652bd7d96a7da4d59b999b669ced0a9cc2f0a",
+          "record_text_sha256": "1f4d3fa6492cf059ea9cceebe42652bd7d96a7da4d59b999b669ced0a9cc2f0a"
+        },
+        {
+          "id": "4effa15f-e4ed-4392-8d37-7e4736eac251",
+          "role": "user",
+          "timestamp": "2026-11-10T21:52:23.068Z",
+          "source_text_sha256": "bbebb3e07a137a6e805591f9f7a4c459b639f9c960ea76887ba6387bfb5ae4c6",
+          "record_text_sha256": "bbebb3e07a137a6e805591f9f7a4c459b639f9c960ea76887ba6387bfb5ae4c6"
+        },
+        {
+          "id": "1a9b9c68-1467-44d7-af9f-ba47ee929e8d",
+          "role": "assistant",
+          "timestamp": "2026-11-10T21:52:29.766Z",
+          "source_text_sha256": "027aaa0f4add783207fd35eeeec8ee9de33c4fad281f6f8b780d14cf05c98f75",
+          "record_text_sha256": "027aaa0f4add783207fd35eeeec8ee9de33c4fad281f6f8b780d14cf05c98f75"
+        },
+        {
+          "id": "0ade0747-974e-405a-922a-4d991ecfe51e",
+          "role": "assistant",
+          "timestamp": "2026-11-10T21:54:11.075Z",
+          "source_text_sha256": "c0a3a959a3d90cbc408661f0008209055cd7bdb3fb0bc562b664f5fd6200f897",
+          "record_text_sha256": "c0a3a959a3d90cbc408661f0008209055cd7bdb3fb0bc562b664f5fd6200f897"
+        },
+        {
+          "id": "c3b518aa-2d89-4700-aaf4-3129e8c34687",
+          "role": "user",
+          "timestamp": "2026-11-10T21:56:47.989Z",
+          "source_text_sha256": "711d7b78e50d5fb385d786dfd30b19eed5423cdc83aa7f862a943f8ef7b362ff",
+          "record_text_sha256": "711d7b78e50d5fb385d786dfd30b19eed5423cdc83aa7f862a943f8ef7b362ff"
+        },
+        {
+          "id": "7ccc68c2-5272-413e-863b-71883aa72e49",
+          "role": "assistant",
+          "timestamp": "2026-11-10T21:56:52.465Z",
+          "source_text_sha256": "2d6a79a8eaea0809da772e13911edb468e195b88315a7034b8081462e33b82fb",
+          "record_text_sha256": "2d6a79a8eaea0809da772e13911edb468e195b88315a7034b8081462e33b82fb"
+        },
+        {
+          "id": "279b4db5-2fd7-4c77-90c7-090eaaf8b87c",
+          "role": "user",
+          "timestamp": "2026-11-10T22:44:34.883Z",
+          "source_text_sha256": "6179f2a082dbda2476fa3e5875297ab696010d80bf1cd6e88f136ee291fa33e5",
+          "record_text_sha256": "6179f2a082dbda2476fa3e5875297ab696010d80bf1cd6e88f136ee291fa33e5"
+        },
+        {
+          "id": "1fe9c068-f323-41c1-83e8-9dc2ef3c11b8",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:44:47.230Z",
+          "source_text_sha256": "96363975354ee28c787883efd408cba3da66a9d0fb3e78c8d32c81d6225aadd6",
+          "record_text_sha256": "96363975354ee28c787883efd408cba3da66a9d0fb3e78c8d32c81d6225aadd6"
+        },
+        {
+          "id": "8ee2e19f-5c54-4a5c-ba7d-0b7a39c575ac",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:45:33.874Z",
+          "source_text_sha256": "f8a01cf4f63da3940b3744e298ce7d434a64bcb0d46ce0abe92d71043a736ac6",
+          "record_text_sha256": "f8a01cf4f63da3940b3744e298ce7d434a64bcb0d46ce0abe92d71043a736ac6"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/pi/01-exploratory-experiments.md",
+      "title": "Early exploration: color, counterfactuals, dimensionality reduction and error images",
+      "source": "Pi session `2026-11-07T09-31-52-266Z_01a1b559-a04a-701b-96f1-d6883f81d6cf`",
+      "messages": [
+        {
+          "id": "b702abe1",
+          "role": "user",
+          "timestamp": "2026-11-07T10:42:41.226Z",
+          "source_text_sha256": "5cbe7859d0f807beda08d66b9586b66712021f152c2cb04857ad82508e0e8637",
+          "record_text_sha256": "5cbe7859d0f807beda08d66b9586b66712021f152c2cb04857ad82508e0e8637"
+        },
+        {
+          "id": "e5ee1e29",
+          "role": "assistant",
+          "timestamp": "2026-11-07T10:44:23.288Z",
+          "source_text_sha256": "e1e65c2524015d466ca1e4f974ce522851a8bd1aae2768a7554b26acdf844a7b",
+          "record_text_sha256": "e1e65c2524015d466ca1e4f974ce522851a8bd1aae2768a7554b26acdf844a7b"
+        },
+        {
+          "id": "fdfef59a",
+          "role": "assistant",
+          "timestamp": "2026-11-07T10:46:03.089Z",
+          "source_text_sha256": "e183ebc3df8dad311897549e0691b52c1beac83432d84a409ff289188020585c",
+          "record_text_sha256": "e183ebc3df8dad311897549e0691b52c1beac83432d84a409ff289188020585c"
+        },
+        {
+          "id": "370177a0",
+          "role": "assistant",
+          "timestamp": "2026-11-07T10:46:31.029Z",
+          "source_text_sha256": "fbf4ae5db18cc63b340caf3f2165db334dad9ce5b2a7865e7dc204d33627f672",
+          "record_text_sha256": "fbf4ae5db18cc63b340caf3f2165db334dad9ce5b2a7865e7dc204d33627f672"
+        },
+        {
+          "id": "816b3544",
+          "role": "user",
+          "timestamp": "2026-11-07T10:47:10.809Z",
+          "source_text_sha256": "b92c4af9b152f56820b2b2deef9c39112bce4b2a6dcd70f617897a18bed3570c",
+          "record_text_sha256": "b92c4af9b152f56820b2b2deef9c39112bce4b2a6dcd70f617897a18bed3570c"
+        },
+        {
+          "id": "3e9aa881",
+          "role": "assistant",
+          "timestamp": "2026-11-07T10:48:00.119Z",
+          "source_text_sha256": "ee3e090b611501f74ac00e70e5ad434012dcdf45a6c3dba264cdda340e1780e7",
+          "record_text_sha256": "ee3e090b611501f74ac00e70e5ad434012dcdf45a6c3dba264cdda340e1780e7"
+        },
+        {
+          "id": "f66e6215",
+          "role": "user",
+          "timestamp": "2026-11-07T10:49:30.321Z",
+          "source_text_sha256": "7b41b177a197f78725ac3f7bdeb6b51e92397cbb7efcf04de55941e4d80d7395",
+          "record_text_sha256": "7b41b177a197f78725ac3f7bdeb6b51e92397cbb7efcf04de55941e4d80d7395"
+        },
+        {
+          "id": "eec9e7d3",
+          "role": "assistant",
+          "timestamp": "2026-11-07T10:49:39.854Z",
+          "source_text_sha256": "f9d15352ad40acf211fe47a028807a73171c09a4030b295581dfd7d73bcf7c42",
+          "record_text_sha256": "f9d15352ad40acf211fe47a028807a73171c09a4030b295581dfd7d73bcf7c42"
+        },
+        {
+          "id": "877d71f1",
+          "role": "assistant",
+          "timestamp": "2026-11-07T10:54:50.517Z",
+          "source_text_sha256": "930e321a22a1710626b25d6b925152123d6e68f2194a05a136876705ecdb3f51",
+          "record_text_sha256": "930e321a22a1710626b25d6b925152123d6e68f2194a05a136876705ecdb3f51"
+        },
+        {
+          "id": "b2c508f2",
+          "role": "assistant",
+          "timestamp": "2026-11-07T10:58:15.926Z",
+          "source_text_sha256": "9275b8a7f5336d066d498d2fa8fa7aefe96a44c25e94febf0fdbcecab8e90fea",
+          "record_text_sha256": "9275b8a7f5336d066d498d2fa8fa7aefe96a44c25e94febf0fdbcecab8e90fea"
+        },
+        {
+          "id": "23a19066",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:01:23.333Z",
+          "source_text_sha256": "b11cffa9caeffc979a73b56bdb33a1973a3efb6b4073355b88ac756ea8e72fa1",
+          "record_text_sha256": "b11cffa9caeffc979a73b56bdb33a1973a3efb6b4073355b88ac756ea8e72fa1"
+        },
+        {
+          "id": "da66918b",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:03:03.253Z",
+          "source_text_sha256": "5c1f421809c896745e92df626dcc758e3cd07c611a94759eb677ed72d25f0724",
+          "record_text_sha256": "5c1f421809c896745e92df626dcc758e3cd07c611a94759eb677ed72d25f0724"
+        },
+        {
+          "id": "79951381",
+          "role": "user",
+          "timestamp": "2026-11-07T11:03:21.625Z",
+          "source_text_sha256": "bcc958d88cadd38bbae08fdeedf9851623464b8c57c37e49f88bc6d7535971ab",
+          "record_text_sha256": "bcc958d88cadd38bbae08fdeedf9851623464b8c57c37e49f88bc6d7535971ab"
+        },
+        {
+          "id": "17e43860",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:03:31.190Z",
+          "source_text_sha256": "e583eb84d7a0483a9f4d95e8be509035fde9b206c8b9bdbbd4893dfb6fbe46d2",
+          "record_text_sha256": "e583eb84d7a0483a9f4d95e8be509035fde9b206c8b9bdbbd4893dfb6fbe46d2"
+        },
+        {
+          "id": "c814738a",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:14:23.284Z",
+          "source_text_sha256": "8a09a37a697662abc2e4f25e345c3cf765e5c365cfb1d68781c5d8dace8e40cd",
+          "record_text_sha256": "8a09a37a697662abc2e4f25e345c3cf765e5c365cfb1d68781c5d8dace8e40cd"
+        },
+        {
+          "id": "942a98b2",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:18:32.557Z",
+          "source_text_sha256": "f2174446908106bbf8a1a3b2a243f865f59b8a9a380dd2c146c42c3bd30f521a",
+          "record_text_sha256": "f2174446908106bbf8a1a3b2a243f865f59b8a9a380dd2c146c42c3bd30f521a"
+        },
+        {
+          "id": "95bcb4a1",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:22:14.333Z",
+          "source_text_sha256": "2264b23b639bfb08edee4821f1c652e4a8ca25bc6dab4d395012a880b0627a05",
+          "record_text_sha256": "2264b23b639bfb08edee4821f1c652e4a8ca25bc6dab4d395012a880b0627a05"
+        },
+        {
+          "id": "f7352afa",
+          "role": "user",
+          "timestamp": "2026-11-07T11:27:24.553Z",
+          "source_text_sha256": "e91b477ba014aacc5753677a9872fe7905769c0d6c0ce31344cb1f55315aed04",
+          "record_text_sha256": "e91b477ba014aacc5753677a9872fe7905769c0d6c0ce31344cb1f55315aed04"
+        },
+        {
+          "id": "b52bfc06",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:27:53.083Z",
+          "source_text_sha256": "ea09e64ca53ab3700a05e6c32b473acdc0ac434d27b342e67bb9512c68b2fc4d",
+          "record_text_sha256": "ea09e64ca53ab3700a05e6c32b473acdc0ac434d27b342e67bb9512c68b2fc4d"
+        },
+        {
+          "id": "7e4adfd0",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:37:22.487Z",
+          "source_text_sha256": "b8f03acce110c7c58c7d063cbf0a444af056743c56cd94964e040af814df6fee",
+          "record_text_sha256": "b8f03acce110c7c58c7d063cbf0a444af056743c56cd94964e040af814df6fee"
+        },
+        {
+          "id": "0a0921a9",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:43:26.441Z",
+          "source_text_sha256": "4ab4665362579baf2531014fc7705fd69678c528ce41e22b4fde45ab19c3745e",
+          "record_text_sha256": "4ab4665362579baf2531014fc7705fd69678c528ce41e22b4fde45ab19c3745e"
+        },
+        {
+          "id": "623c6d3c",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:44:32.129Z",
+          "source_text_sha256": "ddfd58137b3ec29fadf1e8e811b3ab6c5adeee9545793d4a0c9efa091d0b845e",
+          "record_text_sha256": "ddfd58137b3ec29fadf1e8e811b3ab6c5adeee9545793d4a0c9efa091d0b845e"
+        },
+        {
+          "id": "6d866e02",
+          "role": "user",
+          "timestamp": "2026-11-07T11:46:21.858Z",
+          "source_text_sha256": "d6458b168021c2afeab3fbee491358c2a8d718e49df2249c460cfa641f28338d",
+          "record_text_sha256": "d6458b168021c2afeab3fbee491358c2a8d718e49df2249c460cfa641f28338d"
+        },
+        {
+          "id": "f848dbbb",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:47:32.730Z",
+          "source_text_sha256": "f70005c6c376aff5d98a5741000c454929f40d1a6291bc908cf39b83d3a71542",
+          "record_text_sha256": "f70005c6c376aff5d98a5741000c454929f40d1a6291bc908cf39b83d3a71542"
+        },
+        {
+          "id": "f3979725",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:48:14.708Z",
+          "source_text_sha256": "006da8281fab9a1ce17cd69e35665233230f478b9c65326c53b27ba3c6b70719",
+          "record_text_sha256": "006da8281fab9a1ce17cd69e35665233230f478b9c65326c53b27ba3c6b70719"
+        },
+        {
+          "id": "a154e596",
+          "role": "user",
+          "timestamp": "2026-11-07T11:49:11.056Z",
+          "source_text_sha256": "73bc39c5f75d920e27a963dbbaaef7b5398fa92b63b7103438a0a2ee5ac3e7a8",
+          "record_text_sha256": "73bc39c5f75d920e27a963dbbaaef7b5398fa92b63b7103438a0a2ee5ac3e7a8"
+        },
+        {
+          "id": "cd6f8269",
+          "role": "assistant",
+          "timestamp": "2026-11-07T11:49:36.264Z",
+          "source_text_sha256": "587955035b17f71031ad2672e4c9a040ea71f792c1378c4d0c6ff2d24f292039",
+          "record_text_sha256": "587955035b17f71031ad2672e4c9a040ea71f792c1378c4d0c6ff2d24f292039"
+        },
+        {
+          "id": "c339af81",
+          "role": "user",
+          "timestamp": "2026-11-08T15:09:02.270Z",
+          "source_text_sha256": "8bfad9bc0e75f506973bbbabcc7b2547c8b3dd8002fe30ae7026be9e5809f48f",
+          "record_text_sha256": "8bfad9bc0e75f506973bbbabcc7b2547c8b3dd8002fe30ae7026be9e5809f48f"
+        },
+        {
+          "id": "aeee48ba",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:11:00.133Z",
+          "source_text_sha256": "1b8db9d376d25586cb30e7c4189aaca4fc52b7c3858d126494204cf1ac81a471",
+          "record_text_sha256": "1b8db9d376d25586cb30e7c4189aaca4fc52b7c3858d126494204cf1ac81a471"
+        },
+        {
+          "id": "ffd919a7",
+          "role": "user",
+          "timestamp": "2026-11-08T15:18:44.666Z",
+          "source_text_sha256": "126561f1e8c6ffe9b11e1a1b0f3eec6c96904c1a336c4ad5d3be9512481f5e19",
+          "record_text_sha256": "126561f1e8c6ffe9b11e1a1b0f3eec6c96904c1a336c4ad5d3be9512481f5e19"
+        },
+        {
+          "id": "0a276c06",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:19:46.352Z",
+          "source_text_sha256": "80b63e008a29437ec1d00960c4efc019cc0a41c366f2fd523d0af956d84078af",
+          "record_text_sha256": "80b63e008a29437ec1d00960c4efc019cc0a41c366f2fd523d0af956d84078af"
+        },
+        {
+          "id": "e532f5a6",
+          "role": "user",
+          "timestamp": "2026-11-08T15:30:21.826Z",
+          "source_text_sha256": "16c7b8b45f680b4c394cdc5702f5f711affb4615abe6fd92eb553c1edd86a2d0",
+          "record_text_sha256": "16c7b8b45f680b4c394cdc5702f5f711affb4615abe6fd92eb553c1edd86a2d0"
+        },
+        {
+          "id": "0d49d5ae",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:31:54.398Z",
+          "source_text_sha256": "8d8d9c1e1d8050dcfb270f5edabd450c7ecd030ada7cf74bf71910cd213017e9",
+          "record_text_sha256": "8d8d9c1e1d8050dcfb270f5edabd450c7ecd030ada7cf74bf71910cd213017e9"
+        },
+        {
+          "id": "4dbd1423",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:34:54.034Z",
+          "source_text_sha256": "7c60d70a4d058a336aa2d0e5d94394db7dfa0fea9a4bd014a8b91d72f897ca12",
+          "record_text_sha256": "7c60d70a4d058a336aa2d0e5d94394db7dfa0fea9a4bd014a8b91d72f897ca12"
+        },
+        {
+          "id": "f8187777",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:42:54.091Z",
+          "source_text_sha256": "114bca16d3af49537d7fd66483ddea2033a738ab9400499b5f63638ebd55d745",
+          "record_text_sha256": "114bca16d3af49537d7fd66483ddea2033a738ab9400499b5f63638ebd55d745"
+        },
+        {
+          "id": "16b600da",
+          "role": "user",
+          "timestamp": "2026-11-08T15:43:54.905Z",
+          "source_text_sha256": "7f4c81bec3c883992e1a33631353afce757dcc5e2e820f050048fff6e23538e7",
+          "record_text_sha256": "7f4c81bec3c883992e1a33631353afce757dcc5e2e820f050048fff6e23538e7"
+        },
+        {
+          "id": "ed21ef19",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:44:42.238Z",
+          "source_text_sha256": "9641c66bb1dec08b35146dda0a1590a959b73120cd0cc20753262b02bb9d88d1",
+          "record_text_sha256": "9641c66bb1dec08b35146dda0a1590a959b73120cd0cc20753262b02bb9d88d1"
+        },
+        {
+          "id": "1039d7e8",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:47:21.714Z",
+          "source_text_sha256": "30d7908ecfbc55be20f25dbe89e9538de094a5a1c88218907d46acf295cd1241",
+          "record_text_sha256": "30d7908ecfbc55be20f25dbe89e9538de094a5a1c88218907d46acf295cd1241"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/pi/02-baseline-confidence-and-cache.md",
+      "title": "Building the baseline, confidence analysis and reusable prediction caches",
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "messages": [
+        {
+          "id": "eab496e6",
+          "role": "user",
+          "timestamp": "2026-11-08T15:35:07.604Z",
+          "source_text_sha256": "0181b8fbb2dd6dfb4564c527648fa232048858c0c12196c90df238534127ebed",
+          "record_text_sha256": "0181b8fbb2dd6dfb4564c527648fa232048858c0c12196c90df238534127ebed"
+        },
+        {
+          "id": "b9d320c9",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:35:27.368Z",
+          "source_text_sha256": "7909e98f4b63c9730c9f51aa1df29b6164c28c63166f8416b5b1bc4284b615e3",
+          "record_text_sha256": "7909e98f4b63c9730c9f51aa1df29b6164c28c63166f8416b5b1bc4284b615e3"
+        },
+        {
+          "id": "eba7af76",
+          "role": "user",
+          "timestamp": "2026-11-08T15:40:40.842Z",
+          "source_text_sha256": "0fa6bc2cefcf70d56fa8b482eecff8042e1bc83de79a128b00eeffbadb9e4ab5",
+          "record_text_sha256": "0fa6bc2cefcf70d56fa8b482eecff8042e1bc83de79a128b00eeffbadb9e4ab5"
+        },
+        {
+          "id": "963420ef",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:43:11.852Z",
+          "source_text_sha256": "9ada66ecdffdac81764092314e81031dd631a08a4f6c32de6b80ec6b8d6cce94",
+          "record_text_sha256": "9ada66ecdffdac81764092314e81031dd631a08a4f6c32de6b80ec6b8d6cce94"
+        },
+        {
+          "id": "3fe007ea",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:53:31.578Z",
+          "source_text_sha256": "2cac148e511d0a6fba047c9cca84a1f7e85992debdd58bf7fab9e53cf6d2ca6a",
+          "record_text_sha256": "2cac148e511d0a6fba047c9cca84a1f7e85992debdd58bf7fab9e53cf6d2ca6a"
+        },
+        {
+          "id": "c8df86fd",
+          "role": "user",
+          "timestamp": "2026-11-08T15:53:52.606Z",
+          "source_text_sha256": "d007b2ad2926fec15bd1aede1b2e5755aa5caa0812bce1b7e287770576f740dd",
+          "record_text_sha256": "d007b2ad2926fec15bd1aede1b2e5755aa5caa0812bce1b7e287770576f740dd"
+        },
+        {
+          "id": "a302731d",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:53:55.641Z",
+          "source_text_sha256": "f30a8fc5f6d30481a58e94737912b9237bae7e1cfdca0b05198a585fe6f731b6",
+          "record_text_sha256": "f30a8fc5f6d30481a58e94737912b9237bae7e1cfdca0b05198a585fe6f731b6"
+        },
+        {
+          "id": "4f7dcf9c",
+          "role": "user",
+          "timestamp": "2026-11-08T15:58:19.797Z",
+          "source_text_sha256": "37cc4f426fe1e0d71ad0973d8a370f56750b0ea37af2cf3f1630da27d1b260eb",
+          "record_text_sha256": "37cc4f426fe1e0d71ad0973d8a370f56750b0ea37af2cf3f1630da27d1b260eb"
+        },
+        {
+          "id": "88266b19",
+          "role": "assistant",
+          "timestamp": "2026-11-08T15:58:33.624Z",
+          "source_text_sha256": "260c0764b0e2040cf47cc01d5d7bda7c6c23648e92164ae11580e3e6c30fd798",
+          "record_text_sha256": "260c0764b0e2040cf47cc01d5d7bda7c6c23648e92164ae11580e3e6c30fd798"
+        },
+        {
+          "id": "d932740a",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:00:23.856Z",
+          "source_text_sha256": "c9e61096fff4ddabd84a19f834e2300317e29482c5708bb691a7c99094e039c5",
+          "record_text_sha256": "c9e61096fff4ddabd84a19f834e2300317e29482c5708bb691a7c99094e039c5"
+        },
+        {
+          "id": "d863991e",
+          "role": "user",
+          "timestamp": "2026-11-08T16:08:07.493Z",
+          "source_text_sha256": "52946afe2922fd847e1d4cdcd3ffa268fb06699558a7be3308acc0f05b8070d0",
+          "record_text_sha256": "52946afe2922fd847e1d4cdcd3ffa268fb06699558a7be3308acc0f05b8070d0"
+        },
+        {
+          "id": "ef44600e",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:08:28.461Z",
+          "source_text_sha256": "347bb4d8fc63e7fd1989d9bbad128ccde46ab0a56302ee5170150b5e57cdc4e9",
+          "record_text_sha256": "347bb4d8fc63e7fd1989d9bbad128ccde46ab0a56302ee5170150b5e57cdc4e9"
+        },
+        {
+          "id": "22ed2d9d",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:09:33.367Z",
+          "source_text_sha256": "4ad0e04131d7243ed7eca1afd3ca413f8ca5a65273380d71aa3793b4a62d99a7",
+          "record_text_sha256": "4ad0e04131d7243ed7eca1afd3ca413f8ca5a65273380d71aa3793b4a62d99a7"
+        },
+        {
+          "id": "5ce2f47f",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:16:56.206Z",
+          "source_text_sha256": "cbc34611d0bd0e9aeab9e1d0eb7e4fcbbb71e55a1e92edd1dc974fb1dd817ecd",
+          "record_text_sha256": "cbc34611d0bd0e9aeab9e1d0eb7e4fcbbb71e55a1e92edd1dc974fb1dd817ecd"
+        },
+        {
+          "id": "0fe1bc88",
+          "role": "user",
+          "timestamp": "2026-11-08T16:26:29.446Z",
+          "source_text_sha256": "8d23e6ccd3654480c8111abac5b5309ec51e16a13833b7e068b02df9e514e5ea",
+          "record_text_sha256": "8d23e6ccd3654480c8111abac5b5309ec51e16a13833b7e068b02df9e514e5ea"
+        },
+        {
+          "id": "ebe2baba",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:28:29.943Z",
+          "source_text_sha256": "11380392de1792a20ae7627122b2d20dd90bfa8ab8cdfe58282ba3b4b0ecf44c",
+          "record_text_sha256": "11380392de1792a20ae7627122b2d20dd90bfa8ab8cdfe58282ba3b4b0ecf44c"
+        },
+        {
+          "id": "9c2bb4f2",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:29:23.600Z",
+          "source_text_sha256": "23e58c7952501a72b0fd38b1b479bbe7e83bec2381d0c7e3ee3c3d9279fea41f",
+          "record_text_sha256": "23e58c7952501a72b0fd38b1b479bbe7e83bec2381d0c7e3ee3c3d9279fea41f"
+        },
+        {
+          "id": "cd9b37f7",
+          "role": "user",
+          "timestamp": "2026-11-08T16:41:31.898Z",
+          "source_text_sha256": "da7133fc697addf313eb28b4d7e9459ecd6459d6459a7a48766dc1992a9b1e79",
+          "record_text_sha256": "da7133fc697addf313eb28b4d7e9459ecd6459d6459a7a48766dc1992a9b1e79"
+        },
+        {
+          "id": "46c58cfb",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:41:40.931Z",
+          "source_text_sha256": "c23f27265bbc65183a9cac14ddb2b38a1ade0cb7c11b2e795a3330eee9549685",
+          "record_text_sha256": "c23f27265bbc65183a9cac14ddb2b38a1ade0cb7c11b2e795a3330eee9549685"
+        },
+        {
+          "id": "5308d6b7",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:46:24.049Z",
+          "source_text_sha256": "dfe0d155ff43c3677cfff4b81e5e1a49ae870a5b1e45c006c8df9f138b111cf5",
+          "record_text_sha256": "dfe0d155ff43c3677cfff4b81e5e1a49ae870a5b1e45c006c8df9f138b111cf5"
+        },
+        {
+          "id": "0cbbe7f7",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:46:38.036Z",
+          "source_text_sha256": "3ca67b61ae2988e489de3ccf23219af5a8fa62de47fabc7a54d67bc84ad025b2",
+          "record_text_sha256": "3ca67b61ae2988e489de3ccf23219af5a8fa62de47fabc7a54d67bc84ad025b2"
+        },
+        {
+          "id": "297402f2",
+          "role": "user",
+          "timestamp": "2026-11-08T16:49:09.022Z",
+          "source_text_sha256": "ab154d6c404f2295aa7078ffbaecf7b6a967e67f2c200525ba24e040ef357af0",
+          "record_text_sha256": "ab154d6c404f2295aa7078ffbaecf7b6a967e67f2c200525ba24e040ef357af0"
+        },
+        {
+          "id": "0374dde4",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:49:14.152Z",
+          "source_text_sha256": "ab2a928545a2ef9443dbd92413b5af13aa5d204ed806710b4bab42d3e2c40817",
+          "record_text_sha256": "ab2a928545a2ef9443dbd92413b5af13aa5d204ed806710b4bab42d3e2c40817"
+        },
+        {
+          "id": "6f579407",
+          "role": "user",
+          "timestamp": "2026-11-08T16:49:29.900Z",
+          "source_text_sha256": "6d9196e82e898c455ff4a0c8ffa56857c5c22689c1c2469e4386fa901b4aae78",
+          "record_text_sha256": "6d9196e82e898c455ff4a0c8ffa56857c5c22689c1c2469e4386fa901b4aae78"
+        },
+        {
+          "id": "a01ee91d",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:49:36.995Z",
+          "source_text_sha256": "713b6328b66d1997a748d368fb8e767482e3e9c5c422fac85f9ed584877a72cf",
+          "record_text_sha256": "713b6328b66d1997a748d368fb8e767482e3e9c5c422fac85f9ed584877a72cf"
+        },
+        {
+          "id": "899eaecb",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:51:06.572Z",
+          "source_text_sha256": "49f00310749e5e45423d96f558de85acb9443436a70a943dd894fe38ce788cb5",
+          "record_text_sha256": "49f00310749e5e45423d96f558de85acb9443436a70a943dd894fe38ce788cb5"
+        },
+        {
+          "id": "6bed1466",
+          "role": "user",
+          "timestamp": "2026-11-08T16:52:19.023Z",
+          "source_text_sha256": "1608bef5017cc05177e8795658ca224b191fe1ca55e088024e12e0229c7a6e4b",
+          "record_text_sha256": "1608bef5017cc05177e8795658ca224b191fe1ca55e088024e12e0229c7a6e4b"
+        },
+        {
+          "id": "3dcaf159",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:52:50.833Z",
+          "source_text_sha256": "fc4c68e2bb864ec493613bc29b8c4053bddc2d058ce6e321527df13a310c1c9b",
+          "record_text_sha256": "fc4c68e2bb864ec493613bc29b8c4053bddc2d058ce6e321527df13a310c1c9b"
+        },
+        {
+          "id": "0f0915ec",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:53:26.823Z",
+          "source_text_sha256": "f7b90e4fb5deef77b2559b6c6c38334a267582b538b044f1ffc3259de1a0fbd3",
+          "record_text_sha256": "f7b90e4fb5deef77b2559b6c6c38334a267582b538b044f1ffc3259de1a0fbd3"
+        },
+        {
+          "id": "c1ab20b5",
+          "role": "user",
+          "timestamp": "2026-11-08T16:55:21.398Z",
+          "source_text_sha256": "086ccf7ab47b33facf40995a713595646bd12fb88a9b3397b656b59d24ee1131",
+          "record_text_sha256": "086ccf7ab47b33facf40995a713595646bd12fb88a9b3397b656b59d24ee1131"
+        },
+        {
+          "id": "78210e2e",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:55:58.103Z",
+          "source_text_sha256": "0db6e30becb02a8b72a27a62c90be382802ed2c6e250fba7bb6f5d3dd4d54ff5",
+          "record_text_sha256": "0db6e30becb02a8b72a27a62c90be382802ed2c6e250fba7bb6f5d3dd4d54ff5"
+        },
+        {
+          "id": "cbb7626c",
+          "role": "assistant",
+          "timestamp": "2026-11-08T16:57:32.518Z",
+          "source_text_sha256": "fb34b7be7fb0c8edc0f727e6f81bdf8be4298b6859ba2fd296b19bddcdb9152a",
+          "record_text_sha256": "fb34b7be7fb0c8edc0f727e6f81bdf8be4298b6859ba2fd296b19bddcdb9152a"
+        },
+        {
+          "id": "38cdc25f",
+          "role": "user",
+          "timestamp": "2026-11-08T17:01:18.680Z",
+          "source_text_sha256": "28fdd4616466a1b387b56a4fa4950311e0aa75aff378e36c5edb17c323506f0b",
+          "record_text_sha256": "28fdd4616466a1b387b56a4fa4950311e0aa75aff378e36c5edb17c323506f0b"
+        },
+        {
+          "id": "9a419860",
+          "role": "assistant",
+          "timestamp": "2026-11-08T17:01:27.239Z",
+          "source_text_sha256": "8cba0426a6ab91a87046bf40d99bc0b3bc5b1b5b7145113feca2f661567aa2d0",
+          "record_text_sha256": "8cba0426a6ab91a87046bf40d99bc0b3bc5b1b5b7145113feca2f661567aa2d0"
+        },
+        {
+          "id": "c85c83ca",
+          "role": "user",
+          "timestamp": "2026-11-08T17:06:21.473Z",
+          "source_text_sha256": "07f2f5bd1a1588d87642b9d8502d156747d7bb07ae90b54fa3a74c1baca905f4",
+          "record_text_sha256": "07f2f5bd1a1588d87642b9d8502d156747d7bb07ae90b54fa3a74c1baca905f4"
+        },
+        {
+          "id": "26391c23",
+          "role": "assistant",
+          "timestamp": "2026-11-08T17:07:33.558Z",
+          "source_text_sha256": "bcf9f1205fa6aaf1827a564b279ab3d1de4c71f2e0c0c49d9a8196c80223f701",
+          "record_text_sha256": "bcf9f1205fa6aaf1827a564b279ab3d1de4c71f2e0c0c49d9a8196c80223f701"
+        },
+        {
+          "id": "4f569157",
+          "role": "assistant",
+          "timestamp": "2026-11-08T17:08:59.214Z",
+          "source_text_sha256": "48729d699f11c061388cc279ed2f8c69db836ab8593ee06e7a06153f77d21e39",
+          "record_text_sha256": "48729d699f11c061388cc279ed2f8c69db836ab8593ee06e7a06153f77d21e39"
+        },
+        {
+          "id": "1d3f0816",
+          "role": "assistant",
+          "timestamp": "2026-11-08T17:19:26.602Z",
+          "source_text_sha256": "d34b13ee28813800e0e3750ed26e102fa37381a178488be909183aff9c2ba78b",
+          "record_text_sha256": "d34b13ee28813800e0e3750ed26e102fa37381a178488be909183aff9c2ba78b"
+        },
+        {
+          "id": "fa603600",
+          "role": "assistant",
+          "timestamp": "2026-11-08T17:20:35.869Z",
+          "source_text_sha256": "c54751a322ac2b0076c457a3038a55ac198a864521cf1d08f57b8fde6d08f399",
+          "record_text_sha256": "c54751a322ac2b0076c457a3038a55ac198a864521cf1d08f57b8fde6d08f399"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/pi/03-error-analysis-and-scope.md",
+      "title": "Interpreting confident mistakes and correcting the occlusion/PCA scope",
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "messages": [
+        {
+          "id": "c6e53d89",
+          "role": "user",
+          "timestamp": "2026-11-08T18:13:18.786Z",
+          "source_text_sha256": "53766d2204c892b080ad49ca8eddab842d799ad753fbb47b72c14117e881bcb4",
+          "record_text_sha256": "53766d2204c892b080ad49ca8eddab842d799ad753fbb47b72c14117e881bcb4"
+        },
+        {
+          "id": "a147ecdc",
+          "role": "assistant",
+          "timestamp": "2026-11-08T18:13:33.802Z",
+          "source_text_sha256": "63456641de06737d993fc214e58e4fd180b6f12be235ed596b5a6ed899496ae8",
+          "record_text_sha256": "63456641de06737d993fc214e58e4fd180b6f12be235ed596b5a6ed899496ae8"
+        },
+        {
+          "id": "5a336b2e",
+          "role": "assistant",
+          "timestamp": "2026-11-08T18:16:54.961Z",
+          "source_text_sha256": "e325ce50bf682749634c15080492597e361279531bff0df88a664265ac09f58a",
+          "record_text_sha256": "e325ce50bf682749634c15080492597e361279531bff0df88a664265ac09f58a"
+        },
+        {
+          "id": "58fcada4",
+          "role": "assistant",
+          "timestamp": "2026-11-08T18:23:16.335Z",
+          "source_text_sha256": "8ccf9bf66f35c8e06e40efe6b629c78c95b556c03c16ec02438cc9896a6fb11f",
+          "record_text_sha256": "8ccf9bf66f35c8e06e40efe6b629c78c95b556c03c16ec02438cc9896a6fb11f"
+        },
+        {
+          "id": "f9e203ad",
+          "role": "assistant",
+          "timestamp": "2026-11-08T18:23:26.869Z",
+          "source_text_sha256": "61edfef8cbd58332a5cf29315f2d45bf49569d9582706eddc46cac338439ff6f",
+          "record_text_sha256": "61edfef8cbd58332a5cf29315f2d45bf49569d9582706eddc46cac338439ff6f"
+        },
+        {
+          "id": "1f7be083",
+          "role": "user",
+          "timestamp": "2026-11-08T19:17:13.451Z",
+          "source_text_sha256": "4f3b8c6adc83c5c08e36555a03bc77856a1f65410c561be9b9b561e265ef5c0b",
+          "record_text_sha256": "4f3b8c6adc83c5c08e36555a03bc77856a1f65410c561be9b9b561e265ef5c0b"
+        },
+        {
+          "id": "558eb57a",
+          "role": "assistant",
+          "timestamp": "2026-11-08T19:17:24.401Z",
+          "source_text_sha256": "457079c856cba25605d8c3aee29a0261f799641c213eadaddc93a6dfe95b5177",
+          "record_text_sha256": "457079c856cba25605d8c3aee29a0261f799641c213eadaddc93a6dfe95b5177"
+        },
+        {
+          "id": "af4e320a",
+          "role": "user",
+          "timestamp": "2026-11-08T19:18:23.822Z",
+          "source_text_sha256": "676d83642111b46bb2df091b4f1393231e477813ca76e1235f72793ae3d82d8f",
+          "record_text_sha256": "676d83642111b46bb2df091b4f1393231e477813ca76e1235f72793ae3d82d8f"
+        },
+        {
+          "id": "8b07f3b3",
+          "role": "assistant",
+          "timestamp": "2026-11-08T19:18:36.485Z",
+          "source_text_sha256": "87eecf990aef9e1098b54f4766e3d7212fb523d000146307b2cce111a8418551",
+          "record_text_sha256": "87eecf990aef9e1098b54f4766e3d7212fb523d000146307b2cce111a8418551"
+        },
+        {
+          "id": "505388d8",
+          "role": "assistant",
+          "timestamp": "2026-11-08T19:20:51.006Z",
+          "source_text_sha256": "31a18b7d36d31ec7fca79bba4817f8b5b032e905b1605be3af154b16024ea019",
+          "record_text_sha256": "31a18b7d36d31ec7fca79bba4817f8b5b032e905b1605be3af154b16024ea019"
+        },
+        {
+          "id": "92fec08f",
+          "role": "user",
+          "timestamp": "2026-11-08T19:31:49.753Z",
+          "source_text_sha256": "dc7fec0b8cafe2d7d7685d7613179f51fc3f3e53e19dd0c03ed44155c72e9021",
+          "record_text_sha256": "dc7fec0b8cafe2d7d7685d7613179f51fc3f3e53e19dd0c03ed44155c72e9021"
+        },
+        {
+          "id": "b82493c7",
+          "role": "assistant",
+          "timestamp": "2026-11-08T19:32:32.253Z",
+          "source_text_sha256": "049696f406e636a045dd11aa48e8bb1230641cf6a484a78387c49c89cc4437e0",
+          "record_text_sha256": "049696f406e636a045dd11aa48e8bb1230641cf6a484a78387c49c89cc4437e0"
+        },
+        {
+          "id": "37ac8aea",
+          "role": "assistant",
+          "timestamp": "2026-11-08T19:32:52.772Z",
+          "source_text_sha256": "d0e2c34f50489b076c572ee846a9571636f07b7972754b790b5da6e30cb8bcb0",
+          "record_text_sha256": "d0e2c34f50489b076c572ee846a9571636f07b7972754b790b5da6e30cb8bcb0"
+        },
+        {
+          "id": "fd98f7fb",
+          "role": "user",
+          "timestamp": "2026-11-09T00:20:54.993Z",
+          "source_text_sha256": "01f6e171718541e3f03cd81371a751dd1d0fbce7c2fee2c995251479aa0eb8bf",
+          "record_text_sha256": "01f6e171718541e3f03cd81371a751dd1d0fbce7c2fee2c995251479aa0eb8bf"
+        },
+        {
+          "id": "c4f83904",
+          "role": "assistant",
+          "timestamp": "2026-11-09T00:20:59.148Z",
+          "source_text_sha256": "f41aff7bf9f73a7651a24df9f9c6bcd43189111b5009c80881e124c2830cf6a6",
+          "record_text_sha256": "f41aff7bf9f73a7651a24df9f9c6bcd43189111b5009c80881e124c2830cf6a6"
+        },
+        {
+          "id": "7f6475af",
+          "role": "user",
+          "timestamp": "2026-11-09T00:52:18.034Z",
+          "source_text_sha256": "2bf7c423cf25fdc6d03e31552e5d7765dded199b2ca8112f09687bded94ca3c2",
+          "record_text_sha256": "2bf7c423cf25fdc6d03e31552e5d7765dded199b2ca8112f09687bded94ca3c2"
+        },
+        {
+          "id": "2b33f9e9",
+          "role": "assistant",
+          "timestamp": "2026-11-09T00:52:36.553Z",
+          "source_text_sha256": "7af647a8c3f0c2618dd64004c77f7231da6044080bd674ecb3ad8cc38ea648de",
+          "record_text_sha256": "7af647a8c3f0c2618dd64004c77f7231da6044080bd674ecb3ad8cc38ea648de"
+        },
+        {
+          "id": "25c30be9",
+          "role": "user",
+          "timestamp": "2026-11-09T01:04:33.290Z",
+          "source_text_sha256": "bb09831aec4a541bbec6bdbc3a037d9de2738b64662a78743c836ec9ff3b64c2",
+          "record_text_sha256": "bb09831aec4a541bbec6bdbc3a037d9de2738b64662a78743c836ec9ff3b64c2"
+        },
+        {
+          "id": "508aa0fe",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:04:41.333Z",
+          "source_text_sha256": "03b31360159570ecf11207bb200c6d78d87ae4c5fe9b81a6d563a99101e94bae",
+          "record_text_sha256": "03b31360159570ecf11207bb200c6d78d87ae4c5fe9b81a6d563a99101e94bae"
+        },
+        {
+          "id": "ea4d1dd8",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:10:26.587Z",
+          "source_text_sha256": "efd36f47dd87de07e47feb1aea2d09a6d27783b0f8ccb58301e51fd34125294b",
+          "record_text_sha256": "efd36f47dd87de07e47feb1aea2d09a6d27783b0f8ccb58301e51fd34125294b"
+        },
+        {
+          "id": "dfeb3505",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:15:17.176Z",
+          "source_text_sha256": "4720d780e5298d1c7fca22e2abccab24bcf41257db94f52f850e543489d33206",
+          "record_text_sha256": "4720d780e5298d1c7fca22e2abccab24bcf41257db94f52f850e543489d33206"
+        },
+        {
+          "id": "1b29fe60",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:15:29.192Z",
+          "source_text_sha256": "fbc604c6bedc662aaa29796abeef9bf96354aeb6bb9d40b86c3f8ff498f21fbd",
+          "record_text_sha256": "fbc604c6bedc662aaa29796abeef9bf96354aeb6bb9d40b86c3f8ff498f21fbd"
+        },
+        {
+          "id": "0becf4d4",
+          "role": "user",
+          "timestamp": "2026-11-09T01:16:41.341Z",
+          "source_text_sha256": "4e9036e5fbcd73b5f936789f4507eef3bdbb20cb70a4923cf80d513f9e0347ec",
+          "record_text_sha256": "6182a848a4871c04d19fa00ead4ede322aa97e66f6c9aca190862531771f41b2"
+        },
+        {
+          "id": "34ac9669",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:16:54.923Z",
+          "source_text_sha256": "0681d2fa29eb38d369d72f13140cc21ec93141a2fc9c2522f7926d508125c634",
+          "record_text_sha256": "0681d2fa29eb38d369d72f13140cc21ec93141a2fc9c2522f7926d508125c634"
+        },
+        {
+          "id": "5dbc1824",
+          "role": "user",
+          "timestamp": "2026-11-09T01:19:12.594Z",
+          "source_text_sha256": "62e0cc3c8d432c96a960103b1816ef6cc55f4d8a0042501db442fe84802ce6d8",
+          "record_text_sha256": "62e0cc3c8d432c96a960103b1816ef6cc55f4d8a0042501db442fe84802ce6d8"
+        },
+        {
+          "id": "b996423f",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:19:33.074Z",
+          "source_text_sha256": "1fd2ac0bd3b006b5e9fccf64d4e200ba349a8af8edb5bdc2a9506f5c126404d6",
+          "record_text_sha256": "1fd2ac0bd3b006b5e9fccf64d4e200ba349a8af8edb5bdc2a9506f5c126404d6"
+        },
+        {
+          "id": "c3c9e9c4",
+          "role": "user",
+          "timestamp": "2026-11-09T01:20:22.146Z",
+          "source_text_sha256": "8bacbe7883ffbc5f112a425b2b0b75f27c73a086717f92bcaf39ea7b73640638",
+          "record_text_sha256": "8bacbe7883ffbc5f112a425b2b0b75f27c73a086717f92bcaf39ea7b73640638"
+        },
+        {
+          "id": "4a3a6c92",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:21:01.626Z",
+          "source_text_sha256": "7b3803bdfa3f4c38b070daef00bfefcee1afc9665b4812504b74be11231ac41f",
+          "record_text_sha256": "7b3803bdfa3f4c38b070daef00bfefcee1afc9665b4812504b74be11231ac41f"
+        },
+        {
+          "id": "c930430d",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:29:18.976Z",
+          "source_text_sha256": "01020318ae175d3a79c7cf5e79b564e14a25db8d78eb6f1b89628ffae55ff0a8",
+          "record_text_sha256": "01020318ae175d3a79c7cf5e79b564e14a25db8d78eb6f1b89628ffae55ff0a8"
+        },
+        {
+          "id": "27d87d46",
+          "role": "user",
+          "timestamp": "2026-11-09T01:30:22.195Z",
+          "source_text_sha256": "aecc797d8949f07e5a077160cb4011a5853aec329ae8f94b2ef311d586599d0d",
+          "record_text_sha256": "aecc797d8949f07e5a077160cb4011a5853aec329ae8f94b2ef311d586599d0d"
+        },
+        {
+          "id": "6e2d9dfe",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:30:58.143Z",
+          "source_text_sha256": "6466fa2d7acaa47bf24da63588dc242cbe329e09c849d95a0bc24ac80bff12f5",
+          "record_text_sha256": "6466fa2d7acaa47bf24da63588dc242cbe329e09c849d95a0bc24ac80bff12f5"
+        },
+        {
+          "id": "66c4fad4",
+          "role": "user",
+          "timestamp": "2026-11-09T01:31:41.914Z",
+          "source_text_sha256": "fe230395b9f51d139875705f333bb8dd84795dcc1f002d667ca6d4eee0e227de",
+          "record_text_sha256": "fe230395b9f51d139875705f333bb8dd84795dcc1f002d667ca6d4eee0e227de"
+        },
+        {
+          "id": "c40b1d45",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:32:23.312Z",
+          "source_text_sha256": "b5f7e61d51ad4acf46a1262996a6b509b84f381c55446d95abe5c2fbf8f0f7b2",
+          "record_text_sha256": "b5f7e61d51ad4acf46a1262996a6b509b84f381c55446d95abe5c2fbf8f0f7b2"
+        },
+        {
+          "id": "ca172cdf",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:34:03.969Z",
+          "source_text_sha256": "ad81a83c35a7bc3090dfe2c826f4068d383c9651cdbbfe5303d435d51b60b74d",
+          "record_text_sha256": "ad81a83c35a7bc3090dfe2c826f4068d383c9651cdbbfe5303d435d51b60b74d"
+        },
+        {
+          "id": "b50b206f",
+          "role": "user",
+          "timestamp": "2026-11-09T01:42:21.009Z",
+          "source_text_sha256": "94dc124f0552d04acbb08300cc660f085e91f9ecc981c97bf0f3ae9400903866",
+          "record_text_sha256": "94dc124f0552d04acbb08300cc660f085e91f9ecc981c97bf0f3ae9400903866"
+        },
+        {
+          "id": "3aa59d4f",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:42:36.929Z",
+          "source_text_sha256": "55e69b11c752201197631b44d903ac633d073020bcd28bc4e5aec72242fb5ba8",
+          "record_text_sha256": "55e69b11c752201197631b44d903ac633d073020bcd28bc4e5aec72242fb5ba8"
+        },
+        {
+          "id": "001c78d4",
+          "role": "user",
+          "timestamp": "2026-11-09T01:43:37.876Z",
+          "source_text_sha256": "82b7842e84ebc4bbf263de5a01ed68e6e639049b53542117f8b6603e1936ed65",
+          "record_text_sha256": "82b7842e84ebc4bbf263de5a01ed68e6e639049b53542117f8b6603e1936ed65"
+        },
+        {
+          "id": "9bb7ccee",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:44:39.976Z",
+          "source_text_sha256": "435665e6bb941603b7267ec52338160122ac3cdf881eea526fc089e1b11940c7",
+          "record_text_sha256": "435665e6bb941603b7267ec52338160122ac3cdf881eea526fc089e1b11940c7"
+        },
+        {
+          "id": "b03a0652",
+          "role": "user",
+          "timestamp": "2026-11-09T01:44:40.065Z",
+          "source_text_sha256": "c463057580dc752ad296c38ce51395a8e3d1524696a72fd904864d896341106d",
+          "record_text_sha256": "c463057580dc752ad296c38ce51395a8e3d1524696a72fd904864d896341106d"
+        },
+        {
+          "id": "172ed156",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:45:09.581Z",
+          "source_text_sha256": "ca3aa112beba9e88d4445814e87cd1f30dbe108ce1ae8ed7f7ccd9ae9c7ee1f5",
+          "record_text_sha256": "ca3aa112beba9e88d4445814e87cd1f30dbe108ce1ae8ed7f7ccd9ae9c7ee1f5"
+        },
+        {
+          "id": "f7108969",
+          "role": "user",
+          "timestamp": "2026-11-09T01:46:43.040Z",
+          "source_text_sha256": "100f643df597f1761ad6c5baf029a486aafd46305796febd24725f3c594c0150",
+          "record_text_sha256": "100f643df597f1761ad6c5baf029a486aafd46305796febd24725f3c594c0150"
+        },
+        {
+          "id": "4f3ca7fd",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:48:14.573Z",
+          "source_text_sha256": "23be6a159f332a549d09503d9965dcdd8b75433b48e4b90ef8d75e0c751cc98c",
+          "record_text_sha256": "23be6a159f332a549d09503d9965dcdd8b75433b48e4b90ef8d75e0c751cc98c"
+        },
+        {
+          "id": "0923f25d",
+          "role": "assistant",
+          "timestamp": "2026-11-09T01:53:00.437Z",
+          "source_text_sha256": "888058b0b915a4702c126713742f4463e9ca890768a64a989c6b721912d7e8d0",
+          "record_text_sha256": "888058b0b915a4702c126713742f4463e9ca890768a64a989c6b721912d7e8d0"
+        },
+        {
+          "id": "00f635fc",
+          "role": "assistant",
+          "timestamp": "2026-11-09T02:00:24.437Z",
+          "source_text_sha256": "3f57b692e0377623ce3e4662bbd0a22f6f245e9e70b8faa2064617b993dbe90b",
+          "record_text_sha256": "3f57b692e0377623ce3e4662bbd0a22f6f245e9e70b8faa2064617b993dbe90b"
+        },
+        {
+          "id": "95865d38",
+          "role": "assistant",
+          "timestamp": "2026-11-09T02:09:51.226Z",
+          "source_text_sha256": "ef42fd9ecdb3564a235220f8137a61373e2741db366b538d6ad403f630eae170",
+          "record_text_sha256": "ef42fd9ecdb3564a235220f8137a61373e2741db366b538d6ad403f630eae170"
+        },
+        {
+          "id": "f8ee4f22",
+          "role": "assistant",
+          "timestamp": "2026-11-09T02:10:02.715Z",
+          "source_text_sha256": "6f9bf0d4aa238d4dab23c2d183c8b74f2efbcb19378c6238a77f46b496c8f809",
+          "record_text_sha256": "6f9bf0d4aa238d4dab23c2d183c8b74f2efbcb19378c6238a77f46b496c8f809"
+        },
+        {
+          "id": "f1969b5e",
+          "role": "assistant",
+          "timestamp": "2026-11-09T03:14:11.071Z",
+          "source_text_sha256": "44dc45f8bffbd18cab07bdda0f629ca0689dcacfeed007d95018eca4927edc0a",
+          "record_text_sha256": "44dc45f8bffbd18cab07bdda0f629ca0689dcacfeed007d95018eca4927edc0a"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/pi/04-visualization-and-pca-checks.md",
+      "title": "Refining plots and questioning the reliability of PCA decision regions",
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "messages": [
+        {
+          "id": "fc8bcf76",
+          "role": "user",
+          "timestamp": "2026-11-09T10:56:31.981Z",
+          "source_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad",
+          "record_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad"
+        },
+        {
+          "id": "b4efe80e",
+          "role": "assistant",
+          "timestamp": "2026-11-09T10:57:30.778Z",
+          "source_text_sha256": "70e8d561ab5c3e0b8fc02ce0c7f0d2a5804d50da3f08fc16b493bc8578dd4e11",
+          "record_text_sha256": "70e8d561ab5c3e0b8fc02ce0c7f0d2a5804d50da3f08fc16b493bc8578dd4e11"
+        },
+        {
+          "id": "fa5c7741",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:00:00.421Z",
+          "source_text_sha256": "242650b9a31ba57861eec2a375ba57f6d3d624e45febe999de451b3aa77069a6",
+          "record_text_sha256": "242650b9a31ba57861eec2a375ba57f6d3d624e45febe999de451b3aa77069a6"
+        },
+        {
+          "id": "b80e9762",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:07:23.732Z",
+          "source_text_sha256": "92a348272f150b5365296e246c0834a0055d81635ff33796093d0fa82b2d3339",
+          "record_text_sha256": "92a348272f150b5365296e246c0834a0055d81635ff33796093d0fa82b2d3339"
+        },
+        {
+          "id": "82ffe707",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:09:02.754Z",
+          "source_text_sha256": "c62ac9c1e275d91b7fab096afcf2b958aaf3eb989e95dc70f885a9a253ff1f3e",
+          "record_text_sha256": "c62ac9c1e275d91b7fab096afcf2b958aaf3eb989e95dc70f885a9a253ff1f3e"
+        },
+        {
+          "id": "115c3d95",
+          "role": "user",
+          "timestamp": "2026-11-09T11:34:26.572Z",
+          "source_text_sha256": "70a2f641de32f4185a73f61e6daf4930742b229c0b7fc3f28e8448b538be7d3d",
+          "record_text_sha256": "70a2f641de32f4185a73f61e6daf4930742b229c0b7fc3f28e8448b538be7d3d"
+        },
+        {
+          "id": "3f3ab420",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:34:41.754Z",
+          "source_text_sha256": "2ca2e96cbcf88e93a2e7a621f9d4426840e10c8913dd345602431fd0f3e10ffe",
+          "record_text_sha256": "2ca2e96cbcf88e93a2e7a621f9d4426840e10c8913dd345602431fd0f3e10ffe"
+        },
+        {
+          "id": "ca4152ce",
+          "role": "user",
+          "timestamp": "2026-11-09T11:35:40.915Z",
+          "source_text_sha256": "50eea272083b4987e5c8c2d1e41e74f0a38c35a868b39e904ae2bccb023a2c9d",
+          "record_text_sha256": "50eea272083b4987e5c8c2d1e41e74f0a38c35a868b39e904ae2bccb023a2c9d"
+        },
+        {
+          "id": "23509a6c",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:35:48.689Z",
+          "source_text_sha256": "e37300e7fc79382018cceb0597ffd9f5d093afe78a134338a2a79f1c4bf6da28",
+          "record_text_sha256": "e37300e7fc79382018cceb0597ffd9f5d093afe78a134338a2a79f1c4bf6da28"
+        },
+        {
+          "id": "df11c703",
+          "role": "user",
+          "timestamp": "2026-11-09T11:42:43.602Z",
+          "source_text_sha256": "77da51d8b09f52cb17adc74f271ce0933771a1004412889ae4e7fe02a4c2332a",
+          "record_text_sha256": "77da51d8b09f52cb17adc74f271ce0933771a1004412889ae4e7fe02a4c2332a"
+        },
+        {
+          "id": "1abde22d",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:43:08.121Z",
+          "source_text_sha256": "b182681787cc0d0a6d19b7ff61fc3f0c57603bfd74fd5e20d174b77dd9475400",
+          "record_text_sha256": "b182681787cc0d0a6d19b7ff61fc3f0c57603bfd74fd5e20d174b77dd9475400"
+        },
+        {
+          "id": "1453a281",
+          "role": "user",
+          "timestamp": "2026-11-09T11:47:22.914Z",
+          "source_text_sha256": "63df914afa6bb0019f18cd923892166209ed11bd00ace46f411b2531dc3334ee",
+          "record_text_sha256": "63df914afa6bb0019f18cd923892166209ed11bd00ace46f411b2531dc3334ee"
+        },
+        {
+          "id": "5df69361",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:47:36.492Z",
+          "source_text_sha256": "a348096ff2c6ce0e61df171738047f526befbecd1143e6919de1c753cef1c6a0",
+          "record_text_sha256": "a348096ff2c6ce0e61df171738047f526befbecd1143e6919de1c753cef1c6a0"
+        },
+        {
+          "id": "2908401b",
+          "role": "user",
+          "timestamp": "2026-11-09T11:48:36.466Z",
+          "source_text_sha256": "f13c16a03aed2e610d0f27437864c3e22cb87dc9d776e91a7fc266612d0a27ed",
+          "record_text_sha256": "f13c16a03aed2e610d0f27437864c3e22cb87dc9d776e91a7fc266612d0a27ed"
+        },
+        {
+          "id": "246ae9c4",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:48:42.581Z",
+          "source_text_sha256": "120de75c565fd2f1a2b22822f8b3354c1eea6a1c86d7e4e0bbac989d46a037a4",
+          "record_text_sha256": "120de75c565fd2f1a2b22822f8b3354c1eea6a1c86d7e4e0bbac989d46a037a4"
+        },
+        {
+          "id": "c5728b0a",
+          "role": "user",
+          "timestamp": "2026-11-09T11:50:35.042Z",
+          "source_text_sha256": "83e70b713bd1a51f42b3fdb2493d00ce1bf2963db965e49725acbe5fe31479d2",
+          "record_text_sha256": "83e70b713bd1a51f42b3fdb2493d00ce1bf2963db965e49725acbe5fe31479d2"
+        },
+        {
+          "id": "9b7b8dd8",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:50:47.125Z",
+          "source_text_sha256": "709f7dd6f07152324772beedc78a6af12a27a8f77eb6266b2dd097ffaeee8352",
+          "record_text_sha256": "709f7dd6f07152324772beedc78a6af12a27a8f77eb6266b2dd097ffaeee8352"
+        },
+        {
+          "id": "b9f5d7c7",
+          "role": "assistant",
+          "timestamp": "2026-11-09T11:56:45.930Z",
+          "source_text_sha256": "c42fd15375131789ac2f5cf0447e1a2f3bfc2daf96c653713b6ecbb45592f00f",
+          "record_text_sha256": "c42fd15375131789ac2f5cf0447e1a2f3bfc2daf96c653713b6ecbb45592f00f"
+        },
+        {
+          "id": "9b882ff0",
+          "role": "user",
+          "timestamp": "2026-11-09T12:00:09.172Z",
+          "source_text_sha256": "68e94d1f57c1b83f5dc8845eda487e855407650008042684fa2ee923bbe19026",
+          "record_text_sha256": "68e94d1f57c1b83f5dc8845eda487e855407650008042684fa2ee923bbe19026"
+        },
+        {
+          "id": "5ef6c70f",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:00:45.046Z",
+          "source_text_sha256": "b1755f6f712aae898985ea72c3ae5e1730e550b7699e0017fec31360035931c1",
+          "record_text_sha256": "b1755f6f712aae898985ea72c3ae5e1730e550b7699e0017fec31360035931c1"
+        },
+        {
+          "id": "e8b01352",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:03:03.566Z",
+          "source_text_sha256": "5fd72309b5855390f10ea2e2460ca71c85d4bc16e71685d37091dc6b45b1f33a",
+          "record_text_sha256": "5fd72309b5855390f10ea2e2460ca71c85d4bc16e71685d37091dc6b45b1f33a"
+        },
+        {
+          "id": "3a9dced2",
+          "role": "user",
+          "timestamp": "2026-11-09T12:07:06.580Z",
+          "source_text_sha256": "b7bb2b499965c9d5b71ad5e886590c65bf7a47d54aea543b81d149e1aa40c863",
+          "record_text_sha256": "b7bb2b499965c9d5b71ad5e886590c65bf7a47d54aea543b81d149e1aa40c863"
+        },
+        {
+          "id": "187d2392",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:07:24.116Z",
+          "source_text_sha256": "ba5ce42fadf294b02a105f25f8b26e71cda32875eb3300f86c34c19ceaad4dd2",
+          "record_text_sha256": "ba5ce42fadf294b02a105f25f8b26e71cda32875eb3300f86c34c19ceaad4dd2"
+        },
+        {
+          "id": "e46e1557",
+          "role": "user",
+          "timestamp": "2026-11-09T12:12:16.289Z",
+          "source_text_sha256": "36cc2fe535ec909f5095cf193114d073f963a4c684d46a9d952b213fdd58fbd5",
+          "record_text_sha256": "36cc2fe535ec909f5095cf193114d073f963a4c684d46a9d952b213fdd58fbd5"
+        },
+        {
+          "id": "cc729803",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:12:26.205Z",
+          "source_text_sha256": "21e9f7179cde10dc4279d0def4967fccce7724eb32151851db6a80f78baa642b",
+          "record_text_sha256": "21e9f7179cde10dc4279d0def4967fccce7724eb32151851db6a80f78baa642b"
+        },
+        {
+          "id": "52649b62",
+          "role": "user",
+          "timestamp": "2026-11-09T12:17:24.897Z",
+          "source_text_sha256": "4d705e91ef915974887fca806a91708ac77f6983876c5508d1f93065baa6f8f4",
+          "record_text_sha256": "4d705e91ef915974887fca806a91708ac77f6983876c5508d1f93065baa6f8f4"
+        },
+        {
+          "id": "f3deafc3",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:17:33.966Z",
+          "source_text_sha256": "3cb13e2598f048590f22b1e7a0d586fce73ebb6665a6ca89c7243fa8dcebd2c7",
+          "record_text_sha256": "3cb13e2598f048590f22b1e7a0d586fce73ebb6665a6ca89c7243fa8dcebd2c7"
+        },
+        {
+          "id": "30b4fc4c",
+          "role": "user",
+          "timestamp": "2026-11-09T12:17:46.169Z",
+          "source_text_sha256": "cce43ae8f7fa5819bd4d3075161fff5898317d8df9262853d1328b390d099207",
+          "record_text_sha256": "cce43ae8f7fa5819bd4d3075161fff5898317d8df9262853d1328b390d099207"
+        },
+        {
+          "id": "53b21ee3",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:17:54.008Z",
+          "source_text_sha256": "9648b251e10fc0353b3d770cf3ff64a5d823c1244f309bfe2d934575bbccf5e1",
+          "record_text_sha256": "9648b251e10fc0353b3d770cf3ff64a5d823c1244f309bfe2d934575bbccf5e1"
+        },
+        {
+          "id": "93e9d4dc",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:25:24.210Z",
+          "source_text_sha256": "48b56d08d53ed49f7aba0157fc3247ae02cc433893bc47e5da632b40a787a4b1",
+          "record_text_sha256": "48b56d08d53ed49f7aba0157fc3247ae02cc433893bc47e5da632b40a787a4b1"
+        },
+        {
+          "id": "786df173",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:25:43.455Z",
+          "source_text_sha256": "9c97b65925d2236eb84db199eb50da92b7474445ca6ad0d5de8e2415fc11e7c4",
+          "record_text_sha256": "9c97b65925d2236eb84db199eb50da92b7474445ca6ad0d5de8e2415fc11e7c4"
+        },
+        {
+          "id": "8a561ff0",
+          "role": "user",
+          "timestamp": "2026-11-09T12:31:01.419Z",
+          "source_text_sha256": "a779b46f8a68dcf30a45e2e82b835b9410c9bc2e1558519057eb46ce65d22cd5",
+          "record_text_sha256": "a779b46f8a68dcf30a45e2e82b835b9410c9bc2e1558519057eb46ce65d22cd5"
+        },
+        {
+          "id": "5e1b3b85",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:31:56.959Z",
+          "source_text_sha256": "97dbe35f7969fd13e257028469033c0fdd072eaeaa8d0c69797daa9fd25ff5c2",
+          "record_text_sha256": "97dbe35f7969fd13e257028469033c0fdd072eaeaa8d0c69797daa9fd25ff5c2"
+        },
+        {
+          "id": "21aa4105",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:36:48.282Z",
+          "source_text_sha256": "57d2ae686f633d197a1ea90e851167558b2b31ff5f10f0662f568aa90010bc28",
+          "record_text_sha256": "57d2ae686f633d197a1ea90e851167558b2b31ff5f10f0662f568aa90010bc28"
+        },
+        {
+          "id": "e89f976a",
+          "role": "user",
+          "timestamp": "2026-11-09T12:38:50.228Z",
+          "source_text_sha256": "d1134ae5c83b183477363fdd390a0ad0681443ff04f7edd0d5638b666ef2b6fc",
+          "record_text_sha256": "d1134ae5c83b183477363fdd390a0ad0681443ff04f7edd0d5638b666ef2b6fc"
+        },
+        {
+          "id": "b114ffc8",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:38:56.619Z",
+          "source_text_sha256": "2585d35cb34d675684285abe0b99bb83571cb24fdba238272425a049fa5fd174",
+          "record_text_sha256": "2585d35cb34d675684285abe0b99bb83571cb24fdba238272425a049fa5fd174"
+        },
+        {
+          "id": "f759251b",
+          "role": "user",
+          "timestamp": "2026-11-09T12:39:40.107Z",
+          "source_text_sha256": "bf4cb9f2d2f310f14fd654c95e8afde2bd370ae52e577fc610dcaca585005c6b",
+          "record_text_sha256": "bf4cb9f2d2f310f14fd654c95e8afde2bd370ae52e577fc610dcaca585005c6b"
+        },
+        {
+          "id": "f43bda9c",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:41:01.771Z",
+          "source_text_sha256": "8f26b943cac25cb87c93433923b2f5e9722481efdd36f7c40480af4f1ec1e20a",
+          "record_text_sha256": "8f26b943cac25cb87c93433923b2f5e9722481efdd36f7c40480af4f1ec1e20a"
+        },
+        {
+          "id": "b1b17bbe",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:45:19.002Z",
+          "source_text_sha256": "d306d7fb6da1a602089e75b6d26e526c5be24034c4b6bee151b84c0a105ecca8",
+          "record_text_sha256": "d306d7fb6da1a602089e75b6d26e526c5be24034c4b6bee151b84c0a105ecca8"
+        },
+        {
+          "id": "9f4c19dd",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:54:11.056Z",
+          "source_text_sha256": "21e2b474cb3c75e9df29c2cb94b878322aa6a6a38ef6e6ad20e6ef479fd39d84",
+          "record_text_sha256": "21e2b474cb3c75e9df29c2cb94b878322aa6a6a38ef6e6ad20e6ef479fd39d84"
+        },
+        {
+          "id": "566cab33",
+          "role": "assistant",
+          "timestamp": "2026-11-09T12:56:15.684Z",
+          "source_text_sha256": "d8f689c304fc86dca24bcaee657f25615e884ba13647a88485eeb23e474c81c1",
+          "record_text_sha256": "d8f689c304fc86dca24bcaee657f25615e884ba13647a88485eeb23e474c81c1"
+        },
+        {
+          "id": "ddb92a8b",
+          "role": "user",
+          "timestamp": "2026-11-09T13:00:23.610Z",
+          "source_text_sha256": "cd15f71d144bb4af965a1ae577f9a3fc9225ca1092d446b3a5764bb890a4a5b1",
+          "record_text_sha256": "cd15f71d144bb4af965a1ae577f9a3fc9225ca1092d446b3a5764bb890a4a5b1"
+        },
+        {
+          "id": "4f0753d0",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:00:56.674Z",
+          "source_text_sha256": "c8507bbbcafbae341e5e44062890f0ef34d8928b9a90006be43da7fe858d45a3",
+          "record_text_sha256": "c8507bbbcafbae341e5e44062890f0ef34d8928b9a90006be43da7fe858d45a3"
+        },
+        {
+          "id": "297ddd0e",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:13:56.088Z",
+          "source_text_sha256": "ee0832b3423b13e7d5bb0bfc28621616a3800d4f1c169ad4ae05fcd9d52c8055",
+          "record_text_sha256": "ee0832b3423b13e7d5bb0bfc28621616a3800d4f1c169ad4ae05fcd9d52c8055"
+        },
+        {
+          "id": "ee209212",
+          "role": "user",
+          "timestamp": "2026-11-09T13:14:06.524Z",
+          "source_text_sha256": "49e1af0b229fa18508719bd28a0d67761643d9ffc7c0638bfdf16dc5349d6e9d",
+          "record_text_sha256": "49e1af0b229fa18508719bd28a0d67761643d9ffc7c0638bfdf16dc5349d6e9d"
+        },
+        {
+          "id": "b68c5e56",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:14:18.969Z",
+          "source_text_sha256": "96adb12cf1212b4c809de31b72c9c7b5950e7783769718dca77300fa3ab904fe",
+          "record_text_sha256": "96adb12cf1212b4c809de31b72c9c7b5950e7783769718dca77300fa3ab904fe"
+        },
+        {
+          "id": "0e45f41f",
+          "role": "user",
+          "timestamp": "2026-11-09T13:16:11.049Z",
+          "source_text_sha256": "e9886011e8a73a67a6bfcacd28549c83c9ccdd9e254a8afe5beff92d4a6513f1",
+          "record_text_sha256": "e9886011e8a73a67a6bfcacd28549c83c9ccdd9e254a8afe5beff92d4a6513f1"
+        },
+        {
+          "id": "e28791e0",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:16:36.854Z",
+          "source_text_sha256": "aa1366dc76a666c5c2d314636546ff031bd1ac51c29824e886b36ca819680fd0",
+          "record_text_sha256": "aa1366dc76a666c5c2d314636546ff031bd1ac51c29824e886b36ca819680fd0"
+        },
+        {
+          "id": "8cc6bac9",
+          "role": "user",
+          "timestamp": "2026-11-09T13:18:13.433Z",
+          "source_text_sha256": "5f3ca2838f7737fa4fe234e7e9b426146df92946ee1e3f9e9ea9ca904ba3e682",
+          "record_text_sha256": "5f3ca2838f7737fa4fe234e7e9b426146df92946ee1e3f9e9ea9ca904ba3e682"
+        },
+        {
+          "id": "6d0183fc",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:18:21.757Z",
+          "source_text_sha256": "cf18630a8d09bfd8809f7852a60b3c382eac3ab8a8877b5d61e0d2ed64a32b97",
+          "record_text_sha256": "cf18630a8d09bfd8809f7852a60b3c382eac3ab8a8877b5d61e0d2ed64a32b97"
+        },
+        {
+          "id": "bb7ac301",
+          "role": "user",
+          "timestamp": "2026-11-09T13:18:52.601Z",
+          "source_text_sha256": "e9da8e22e3c79fb433fa289213389b358175a20dc19f2be69b96a356a9dacbf4",
+          "record_text_sha256": "e9da8e22e3c79fb433fa289213389b358175a20dc19f2be69b96a356a9dacbf4"
+        },
+        {
+          "id": "049c8e1b",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:22:31.833Z",
+          "source_text_sha256": "9d8f22133d7483df889576e760de87124104ac1f439f7bcd338329a947b3c047",
+          "record_text_sha256": "9d8f22133d7483df889576e760de87124104ac1f439f7bcd338329a947b3c047"
+        },
+        {
+          "id": "445732b6",
+          "role": "user",
+          "timestamp": "2026-11-09T13:33:36.673Z",
+          "source_text_sha256": "cb6dac5e10d4b861d5b08065a28859971eb6f242c9b55b640db6360215c83bb2",
+          "record_text_sha256": "cb6dac5e10d4b861d5b08065a28859971eb6f242c9b55b640db6360215c83bb2"
+        },
+        {
+          "id": "7cf974c5",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:34:05.770Z",
+          "source_text_sha256": "9bad46836ec0a14eec1def5f5dec0fbaa56aa8d2f7a3dd231802e36ccba0b950",
+          "record_text_sha256": "9bad46836ec0a14eec1def5f5dec0fbaa56aa8d2f7a3dd231802e36ccba0b950"
+        },
+        {
+          "id": "4ce4f61f",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:34:21.639Z",
+          "source_text_sha256": "fb4190890dddf9c05f28c0e2b5d37fe14b6bdaeea92e4b149e8cd77705706531",
+          "record_text_sha256": "fb4190890dddf9c05f28c0e2b5d37fe14b6bdaeea92e4b149e8cd77705706531"
+        },
+        {
+          "id": "0ff6b80e",
+          "role": "user",
+          "timestamp": "2026-11-09T13:37:14.513Z",
+          "source_text_sha256": "92f948ebe0e5e9cbc69252e7626b42c371f51159aff2db5bf906db8fff5683fb",
+          "record_text_sha256": "92f948ebe0e5e9cbc69252e7626b42c371f51159aff2db5bf906db8fff5683fb"
+        },
+        {
+          "id": "1b7a503e",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:38:01.829Z",
+          "source_text_sha256": "ac018f3dfe97787536ce0ff577d62998ec717e1b568b6e28640cfbb15c7561de",
+          "record_text_sha256": "ac018f3dfe97787536ce0ff577d62998ec717e1b568b6e28640cfbb15c7561de"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/pi/05-hypotheses-and-class-confusion.md",
+      "title": "Targeted hypotheses, exploratory tools and class-confusion analysis",
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "messages": [
+        {
+          "id": "2399f789",
+          "role": "user",
+          "timestamp": "2026-11-09T13:58:42.441Z",
+          "source_text_sha256": "1a0497dd350f59388dfdb308c4c115d3651a03d1b4238f03c8d9a92d42091f58",
+          "record_text_sha256": "1a0497dd350f59388dfdb308c4c115d3651a03d1b4238f03c8d9a92d42091f58"
+        },
+        {
+          "id": "c7c08a0b",
+          "role": "assistant",
+          "timestamp": "2026-11-09T13:58:52.591Z",
+          "source_text_sha256": "e64d52573cf53f140e09a269d95fb325029dd69a8c7a35804643136c52143018",
+          "record_text_sha256": "e64d52573cf53f140e09a269d95fb325029dd69a8c7a35804643136c52143018"
+        },
+        {
+          "id": "1737d396",
+          "role": "assistant",
+          "timestamp": "2026-11-09T14:10:34.702Z",
+          "source_text_sha256": "2f7a9b974147b1309c5cde1c77787a025d026c03f72873750a62f1d63dc7b307",
+          "record_text_sha256": "2f7a9b974147b1309c5cde1c77787a025d026c03f72873750a62f1d63dc7b307"
+        },
+        {
+          "id": "aad2a5f9",
+          "role": "user",
+          "timestamp": "2026-11-09T14:12:06.483Z",
+          "source_text_sha256": "adc81c3733cd11b2239579e10d784b1b9df0f85d22e2d788446b565ed4e16136",
+          "record_text_sha256": "adc81c3733cd11b2239579e10d784b1b9df0f85d22e2d788446b565ed4e16136"
+        },
+        {
+          "id": "8ae5b209",
+          "role": "assistant",
+          "timestamp": "2026-11-09T14:12:39.371Z",
+          "source_text_sha256": "e88e419a0bca60c32031b7dc0dfaee0899dfa6f0423753f2e47cce6199042742",
+          "record_text_sha256": "e88e419a0bca60c32031b7dc0dfaee0899dfa6f0423753f2e47cce6199042742"
+        },
+        {
+          "id": "525a60ef",
+          "role": "assistant",
+          "timestamp": "2026-11-09T14:37:19.470Z",
+          "source_text_sha256": "6881458620c2300e96c0916ab3b72a249565c6cbbbbae4dbae6e2071bddd0da5",
+          "record_text_sha256": "6881458620c2300e96c0916ab3b72a249565c6cbbbbae4dbae6e2071bddd0da5"
+        },
+        {
+          "id": "37880553",
+          "role": "assistant",
+          "timestamp": "2026-11-09T14:38:17.640Z",
+          "source_text_sha256": "6a541f26835ae3e1b891001cff723c8b09a8a9d21dfa98e78788adbae709acc0",
+          "record_text_sha256": "6a541f26835ae3e1b891001cff723c8b09a8a9d21dfa98e78788adbae709acc0"
+        },
+        {
+          "id": "5266859a",
+          "role": "user",
+          "timestamp": "2026-11-09T18:11:49.254Z",
+          "source_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad",
+          "record_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad"
+        },
+        {
+          "id": "2a6df870",
+          "role": "assistant",
+          "timestamp": "2026-11-09T18:28:35.507Z",
+          "source_text_sha256": "34266790c3a4bd8f728107db04de77ac6b2487d240aa6a5b12bfc6666e0a9f71",
+          "record_text_sha256": "34266790c3a4bd8f728107db04de77ac6b2487d240aa6a5b12bfc6666e0a9f71"
+        },
+        {
+          "id": "ece7eb35",
+          "role": "assistant",
+          "timestamp": "2026-11-09T18:35:09.350Z",
+          "source_text_sha256": "15f057d708f20604b8b0bba8ae07191140be86b983986d003fb74e6d41062ef0",
+          "record_text_sha256": "15f057d708f20604b8b0bba8ae07191140be86b983986d003fb74e6d41062ef0"
+        },
+        {
+          "id": "c1088dbf",
+          "role": "user",
+          "timestamp": "2026-11-09T19:15:19.101Z",
+          "source_text_sha256": "57f057e0277fd7b3ec638cdb80c48908f53346ab4a18bb02e27fecd97e7840f6",
+          "record_text_sha256": "57f057e0277fd7b3ec638cdb80c48908f53346ab4a18bb02e27fecd97e7840f6"
+        },
+        {
+          "id": "5679e511",
+          "role": "assistant",
+          "timestamp": "2026-11-09T19:15:54.923Z",
+          "source_text_sha256": "e183e58b49f5e629b6a38efdace28d2e12a9347c0769992b270fa8aa44c1df51",
+          "record_text_sha256": "e183e58b49f5e629b6a38efdace28d2e12a9347c0769992b270fa8aa44c1df51"
+        },
+        {
+          "id": "b6ec5fef",
+          "role": "user",
+          "timestamp": "2026-11-09T19:15:55.032Z",
+          "source_text_sha256": "d68bb2bb5e99df417f58a31aa19d2dbc79db1e2a36925e422ce1802be4593662",
+          "record_text_sha256": "d68bb2bb5e99df417f58a31aa19d2dbc79db1e2a36925e422ce1802be4593662"
+        },
+        {
+          "id": "76d47d85",
+          "role": "assistant",
+          "timestamp": "2026-11-09T19:16:37.595Z",
+          "source_text_sha256": "12919c4116a2359222cdc797a6ab37f7ac43b847a2c136a203149925a26cd15e",
+          "record_text_sha256": "12919c4116a2359222cdc797a6ab37f7ac43b847a2c136a203149925a26cd15e"
+        },
+        {
+          "id": "38364814",
+          "role": "user",
+          "timestamp": "2026-11-09T19:19:44.869Z",
+          "source_text_sha256": "b6ca936808e34216f665afe8a9cc442f8db2cef87135ceea8161515ca35301ef",
+          "record_text_sha256": "b6ca936808e34216f665afe8a9cc442f8db2cef87135ceea8161515ca35301ef"
+        },
+        {
+          "id": "a9116e4d",
+          "role": "assistant",
+          "timestamp": "2026-11-09T19:20:22.212Z",
+          "source_text_sha256": "0812cdf5ad1d8a197acbfae529dc42dbfdd6787d5f73feb6e1e533fe3c58ff5f",
+          "record_text_sha256": "0812cdf5ad1d8a197acbfae529dc42dbfdd6787d5f73feb6e1e533fe3c58ff5f"
+        },
+        {
+          "id": "2ecfa9b3",
+          "role": "assistant",
+          "timestamp": "2026-11-09T19:57:53.454Z",
+          "source_text_sha256": "34d0845d3ac2544d57a11fb842c660af3bcfe32242d9f265246f8f87478b5552",
+          "record_text_sha256": "34d0845d3ac2544d57a11fb842c660af3bcfe32242d9f265246f8f87478b5552"
+        },
+        {
+          "id": "654f920a",
+          "role": "assistant",
+          "timestamp": "2026-11-09T20:02:27.591Z",
+          "source_text_sha256": "c5bc7d24ffdcd47b0499e70791260af6de67f08be18911728f26380366c6bc5e",
+          "record_text_sha256": "c5bc7d24ffdcd47b0499e70791260af6de67f08be18911728f26380366c6bc5e"
+        },
+        {
+          "id": "93259845",
+          "role": "user",
+          "timestamp": "2026-11-09T23:24:00.460Z",
+          "source_text_sha256": "5541c6943e07f50399fe0a09dc7dcb33ad45e25c29dd18985f41fc11e5c2fe00",
+          "record_text_sha256": "5541c6943e07f50399fe0a09dc7dcb33ad45e25c29dd18985f41fc11e5c2fe00"
+        },
+        {
+          "id": "8bbea7c4",
+          "role": "assistant",
+          "timestamp": "2026-11-09T23:24:07.118Z",
+          "source_text_sha256": "cfc73213082c0596efff4a2391bf9db5232972a1da2a8626ce652e5317213742",
+          "record_text_sha256": "cfc73213082c0596efff4a2391bf9db5232972a1da2a8626ce652e5317213742"
+        },
+        {
+          "id": "8639a565",
+          "role": "user",
+          "timestamp": "2026-11-09T23:24:30.862Z",
+          "source_text_sha256": "6fe07ad7ae738bb9a1756c86a05d75614e573962f8d07a172516a83cffc256eb",
+          "record_text_sha256": "6fe07ad7ae738bb9a1756c86a05d75614e573962f8d07a172516a83cffc256eb"
+        },
+        {
+          "id": "320a426e",
+          "role": "assistant",
+          "timestamp": "2026-11-09T23:24:45.560Z",
+          "source_text_sha256": "b895919e51d6c3daefeea02d282a46d84354e3c839d86247a89f4d82dff7c2ab",
+          "record_text_sha256": "b895919e51d6c3daefeea02d282a46d84354e3c839d86247a89f4d82dff7c2ab"
+        },
+        {
+          "id": "68c894fe",
+          "role": "user",
+          "timestamp": "2026-11-10T00:02:09.225Z",
+          "source_text_sha256": "f8c17812085da50425a037ed7afd12da108efcd38785b2ad696e0e7cd2cc59ca",
+          "record_text_sha256": "f8c17812085da50425a037ed7afd12da108efcd38785b2ad696e0e7cd2cc59ca"
+        },
+        {
+          "id": "ee05e583",
+          "role": "assistant",
+          "timestamp": "2026-11-10T00:02:17.604Z",
+          "source_text_sha256": "de5ca4d22a0925d91036a89ce23d6d59069f35f1c4cb12107e0e4aae63285422",
+          "record_text_sha256": "de5ca4d22a0925d91036a89ce23d6d59069f35f1c4cb12107e0e4aae63285422"
+        },
+        {
+          "id": "4ac80cdb",
+          "role": "assistant",
+          "timestamp": "2026-11-10T00:14:50.884Z",
+          "source_text_sha256": "376ed227664ae140b20543799b7a963fe66ea9995d5a247064c7a826b87fbbc3",
+          "record_text_sha256": "376ed227664ae140b20543799b7a963fe66ea9995d5a247064c7a826b87fbbc3"
+        },
+        {
+          "id": "a9f4107b",
+          "role": "user",
+          "timestamp": "2026-11-10T00:18:34.672Z",
+          "source_text_sha256": "c1e9eeeea2f7b25bba72d9cda660b7c4a549c429873144ca7487587e6ff5ca22",
+          "record_text_sha256": "c1e9eeeea2f7b25bba72d9cda660b7c4a549c429873144ca7487587e6ff5ca22"
+        },
+        {
+          "id": "9a220547",
+          "role": "assistant",
+          "timestamp": "2026-11-10T00:18:41.188Z",
+          "source_text_sha256": "f752110effaf40ca781754a0b6eff1a4922c6214e0b7907bf09c871cf68f9a0b",
+          "record_text_sha256": "f752110effaf40ca781754a0b6eff1a4922c6214e0b7907bf09c871cf68f9a0b"
+        },
+        {
+          "id": "782c0553",
+          "role": "user",
+          "timestamp": "2026-11-10T00:19:13.719Z",
+          "source_text_sha256": "9235d8d8d8d4199f9b0acfecda4b1e46ecb107ff7f802d8b7dca5dda5975752c",
+          "record_text_sha256": "9235d8d8d8d4199f9b0acfecda4b1e46ecb107ff7f802d8b7dca5dda5975752c"
+        },
+        {
+          "id": "ceb662d9",
+          "role": "assistant",
+          "timestamp": "2026-11-10T00:19:50.989Z",
+          "source_text_sha256": "149144f78bb28c56755dbbf5759c596a5ea92e2321a369ccdd311276313a2aa0",
+          "record_text_sha256": "149144f78bb28c56755dbbf5759c596a5ea92e2321a369ccdd311276313a2aa0"
+        },
+        {
+          "id": "bfcccc64",
+          "role": "assistant",
+          "timestamp": "2026-11-10T00:20:35.599Z",
+          "source_text_sha256": "30b305a9ba0dbcc66159f44eca43883ddcc844beeca3b8d7e28eb496fd65d6fb",
+          "record_text_sha256": "30b305a9ba0dbcc66159f44eca43883ddcc844beeca3b8d7e28eb496fd65d6fb"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/pi/06-finalization-and-readability.md",
+      "title": "Finalizing the analysis, organizing notebooks and improving readability",
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "messages": [
+        {
+          "id": "00627f15",
+          "role": "user",
+          "timestamp": "2026-11-10T02:39:09.189Z",
+          "source_text_sha256": "db9db6aeae8b28b6336232d93882194f762232e1a80aa11de8af3f646e1af8e1",
+          "record_text_sha256": "db9db6aeae8b28b6336232d93882194f762232e1a80aa11de8af3f646e1af8e1"
+        },
+        {
+          "id": "c9256937",
+          "role": "assistant",
+          "timestamp": "2026-11-10T02:39:16.876Z",
+          "source_text_sha256": "820b4afe83f81192d588c0760e15b875ae8b831f263daa1f5a8e44d4cab70bd8",
+          "record_text_sha256": "820b4afe83f81192d588c0760e15b875ae8b831f263daa1f5a8e44d4cab70bd8"
+        },
+        {
+          "id": "591c1188",
+          "role": "assistant",
+          "timestamp": "2026-11-10T02:45:25.489Z",
+          "source_text_sha256": "65151c81a48f41f9e7565159384be3988b755cbf646d5673e1e69bbf217ac5bd",
+          "record_text_sha256": "65151c81a48f41f9e7565159384be3988b755cbf646d5673e1e69bbf217ac5bd"
+        },
+        {
+          "id": "91e9bacb",
+          "role": "assistant",
+          "timestamp": "2026-11-10T03:04:36.435Z",
+          "source_text_sha256": "7b6e41f6957fd4e771ab51fe318f623dfcfb59925ddfdbcd6063940aec2be0c3",
+          "record_text_sha256": "7b6e41f6957fd4e771ab51fe318f623dfcfb59925ddfdbcd6063940aec2be0c3"
+        },
+        {
+          "id": "f360fd05",
+          "role": "assistant",
+          "timestamp": "2026-11-10T03:08:23.470Z",
+          "source_text_sha256": "b5e915581cd74092caa231dd20a69b546a12e577d11dedc9f481cbfd8edb4155",
+          "record_text_sha256": "b5e915581cd74092caa231dd20a69b546a12e577d11dedc9f481cbfd8edb4155"
+        },
+        {
+          "id": "be8c4bd5",
+          "role": "user",
+          "timestamp": "2026-11-10T09:47:36.353Z",
+          "source_text_sha256": "15ce98c522198cf974309b09825faca157b43dffa38836ac668c9b5f8688ff58",
+          "record_text_sha256": "15ce98c522198cf974309b09825faca157b43dffa38836ac668c9b5f8688ff58"
+        },
+        {
+          "id": "01e12c4f",
+          "role": "assistant",
+          "timestamp": "2026-11-10T09:47:43.819Z",
+          "source_text_sha256": "5488f7a20d7e608930d64205d93ab59efb75aec3fed0b94d896cfa4e9ef8ac96",
+          "record_text_sha256": "5488f7a20d7e608930d64205d93ab59efb75aec3fed0b94d896cfa4e9ef8ac96"
+        },
+        {
+          "id": "50c4ffd2",
+          "role": "user",
+          "timestamp": "2026-11-10T09:49:47.336Z",
+          "source_text_sha256": "e67aa2e0f515c29fd0319f8194b2d8b782bf4c34eef26a3af67d6846537770b5",
+          "record_text_sha256": "e67aa2e0f515c29fd0319f8194b2d8b782bf4c34eef26a3af67d6846537770b5"
+        },
+        {
+          "id": "429af86a",
+          "role": "assistant",
+          "timestamp": "2026-11-10T09:50:25.236Z",
+          "source_text_sha256": "3e362ee0da46d262f192db751d6598126fe60495cf754d6414b0ae66d3cd542f",
+          "record_text_sha256": "3e362ee0da46d262f192db751d6598126fe60495cf754d6414b0ae66d3cd542f"
+        },
+        {
+          "id": "8065ba41",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:10:38.887Z",
+          "source_text_sha256": "e725ada85aa1c0dad2735aed954e8ea15d89459d067431b692e68eebb46ec53d",
+          "record_text_sha256": "e725ada85aa1c0dad2735aed954e8ea15d89459d067431b692e68eebb46ec53d"
+        },
+        {
+          "id": "2d6d4d28",
+          "role": "user",
+          "timestamp": "2026-11-10T10:11:31.330Z",
+          "source_text_sha256": "2dc740440c0a3e7181cdbf22ff8b0e977c1e29367f31f640d825f22320e05113",
+          "record_text_sha256": "2dc740440c0a3e7181cdbf22ff8b0e977c1e29367f31f640d825f22320e05113"
+        },
+        {
+          "id": "247507a7",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:12:52.648Z",
+          "source_text_sha256": "caadfe6d2a6a4dc2b71f0bda611f27f8bdee0b54bfc0378cd2a0a57876186289",
+          "record_text_sha256": "caadfe6d2a6a4dc2b71f0bda611f27f8bdee0b54bfc0378cd2a0a57876186289"
+        },
+        {
+          "id": "91b94f52",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:18:06.756Z",
+          "source_text_sha256": "adfb01ec25993ba84e38bf3c81c0fa5500cfc1a667fb2e4deeeb5c63de16c559",
+          "record_text_sha256": "adfb01ec25993ba84e38bf3c81c0fa5500cfc1a667fb2e4deeeb5c63de16c559"
+        },
+        {
+          "id": "44baa8a5",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:18:23.794Z",
+          "source_text_sha256": "3fe45f7062e9ceb98c30cd31ea6c47743516377f87efa857447836a58fb77151",
+          "record_text_sha256": "3fe45f7062e9ceb98c30cd31ea6c47743516377f87efa857447836a58fb77151"
+        },
+        {
+          "id": "99b54b61",
+          "role": "user",
+          "timestamp": "2026-11-10T10:18:31.103Z",
+          "source_text_sha256": "85dbdf296cd021526ec0aaca2a0f88f4aee6c3104aaf85129aa23e76ed7af2f3",
+          "record_text_sha256": "85dbdf296cd021526ec0aaca2a0f88f4aee6c3104aaf85129aa23e76ed7af2f3"
+        },
+        {
+          "id": "ec5c3036",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:18:39.177Z",
+          "source_text_sha256": "534a94af3f9413d3357e2e4b75cde44a764cd9459130c9392854771caf0673fd",
+          "record_text_sha256": "534a94af3f9413d3357e2e4b75cde44a764cd9459130c9392854771caf0673fd"
+        },
+        {
+          "id": "e8720bf3",
+          "role": "user",
+          "timestamp": "2026-11-10T10:18:53.600Z",
+          "source_text_sha256": "8faee4d1403f17be40f1789dfbd17321165bb0e553eb2a2c883a5db9e3ed847b",
+          "record_text_sha256": "8faee4d1403f17be40f1789dfbd17321165bb0e553eb2a2c883a5db9e3ed847b"
+        },
+        {
+          "id": "63dfe9e8",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:18:58.244Z",
+          "source_text_sha256": "6aff455c47d703b2fa3dceea021c34efb1d3f7299c2f5a9497829af55fcb5bdb",
+          "record_text_sha256": "6aff455c47d703b2fa3dceea021c34efb1d3f7299c2f5a9497829af55fcb5bdb"
+        },
+        {
+          "id": "2269f65e",
+          "role": "user",
+          "timestamp": "2026-11-10T10:28:00.448Z",
+          "source_text_sha256": "2909c5a10d676aff71a8ec0470747f01478f57ca8fcc20a4652216c69ab3051c",
+          "record_text_sha256": "2909c5a10d676aff71a8ec0470747f01478f57ca8fcc20a4652216c69ab3051c"
+        },
+        {
+          "id": "b01bd057",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:28:07.502Z",
+          "source_text_sha256": "fa20f30bb8f4846542329252250611526a175b2f14ace63f7c843f251542a8ef",
+          "record_text_sha256": "fa20f30bb8f4846542329252250611526a175b2f14ace63f7c843f251542a8ef"
+        },
+        {
+          "id": "435c04d5",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:35:40.062Z",
+          "source_text_sha256": "1b4631ecb7fa870c297439be8e56194374bcd36dc7035878861176a591de4fe0",
+          "record_text_sha256": "1b4631ecb7fa870c297439be8e56194374bcd36dc7035878861176a591de4fe0"
+        },
+        {
+          "id": "946bd46c",
+          "role": "assistant",
+          "timestamp": "2026-11-10T10:36:50.707Z",
+          "source_text_sha256": "75b01611cb6e14b0448652c4a2c12c566fd577e596aebe5ecf3016977f995ae4",
+          "record_text_sha256": "75b01611cb6e14b0448652c4a2c12c566fd577e596aebe5ecf3016977f995ae4"
+        },
+        {
+          "id": "be744fea",
+          "role": "user",
+          "timestamp": "2026-11-10T17:09:15.540Z",
+          "source_text_sha256": "bf068af9ea5b37e29b368c4465cd8e778bccbb2719af026c5520700005bb43b6",
+          "record_text_sha256": "bf068af9ea5b37e29b368c4465cd8e778bccbb2719af026c5520700005bb43b6"
+        },
+        {
+          "id": "2fe563cf",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:09:25.443Z",
+          "source_text_sha256": "eb848e1d76a6c84cf2b2f1690257b023d761082a2408cf874644df5de8eee475",
+          "record_text_sha256": "eb848e1d76a6c84cf2b2f1690257b023d761082a2408cf874644df5de8eee475"
+        },
+        {
+          "id": "6d8eef19",
+          "role": "user",
+          "timestamp": "2026-11-10T17:15:45.637Z",
+          "source_text_sha256": "6c0d797b355b6283ede29d53f5227afe16e831b18d50d02ad13c8a90ddc26a68",
+          "record_text_sha256": "6c0d797b355b6283ede29d53f5227afe16e831b18d50d02ad13c8a90ddc26a68"
+        },
+        {
+          "id": "613d9b50",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:16:36.325Z",
+          "source_text_sha256": "d0fa9d6e3c16c50ea0a936db7127382e03abdb7a385c5ed4c6636e7b25790823",
+          "record_text_sha256": "d0fa9d6e3c16c50ea0a936db7127382e03abdb7a385c5ed4c6636e7b25790823"
+        },
+        {
+          "id": "c0ab30db",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:17:37.549Z",
+          "source_text_sha256": "eacccb2d18bc5eb310621fe4678b9843b1368b19e7d065061e70342b25883909",
+          "record_text_sha256": "eacccb2d18bc5eb310621fe4678b9843b1368b19e7d065061e70342b25883909"
+        },
+        {
+          "id": "16aed6b4",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:17:47.932Z",
+          "source_text_sha256": "fe74afe4d84ec0d64f5a6d10b666fd79b4d349d80b76cf3022b59a7ac146e27c",
+          "record_text_sha256": "fe74afe4d84ec0d64f5a6d10b666fd79b4d349d80b76cf3022b59a7ac146e27c"
+        },
+        {
+          "id": "71d4c586",
+          "role": "user",
+          "timestamp": "2026-11-10T17:49:39.679Z",
+          "source_text_sha256": "a283395026df6dba274df24d7cd43884219544330dfd86483e1a77af5efa51d2",
+          "record_text_sha256": "a283395026df6dba274df24d7cd43884219544330dfd86483e1a77af5efa51d2"
+        },
+        {
+          "id": "e6c1fcb3",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:50:16.558Z",
+          "source_text_sha256": "b3d283a2c934c9fe31ed2833cd843dec651be17e4efa6a598a508af55ed0a811",
+          "record_text_sha256": "b3d283a2c934c9fe31ed2833cd843dec651be17e4efa6a598a508af55ed0a811"
+        },
+        {
+          "id": "cf384b26",
+          "role": "user",
+          "timestamp": "2026-11-10T17:50:17.354Z",
+          "source_text_sha256": "57d9797d11248200e2be43fc6719b5cfe1e6b25adbda51e722abc1d0bc7e77b3",
+          "record_text_sha256": "57d9797d11248200e2be43fc6719b5cfe1e6b25adbda51e722abc1d0bc7e77b3"
+        },
+        {
+          "id": "89bf5625",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:50:35.249Z",
+          "source_text_sha256": "0e818fa69b70ad9cb52c0563ec5fa618e4d4c95c5da4845d72299e71113fa916",
+          "record_text_sha256": "0e818fa69b70ad9cb52c0563ec5fa618e4d4c95c5da4845d72299e71113fa916"
+        },
+        {
+          "id": "19fdb16c",
+          "role": "assistant",
+          "timestamp": "2026-11-10T17:50:39.253Z",
+          "source_text_sha256": "7b696355c516be59fec8b79289ffa1fb5335c184d10260823a60b6b9b584bd76",
+          "record_text_sha256": "7b696355c516be59fec8b79289ffa1fb5335c184d10260823a60b6b9b584bd76"
+        },
+        {
+          "id": "e1616397",
+          "role": "user",
+          "timestamp": "2026-11-10T18:17:54.324Z",
+          "source_text_sha256": "8427e18d36b9d4bdba2e80cc827ef4b0a80f21f0e800ce4351b0b5f3a5b2c6ca",
+          "record_text_sha256": "8427e18d36b9d4bdba2e80cc827ef4b0a80f21f0e800ce4351b0b5f3a5b2c6ca"
+        },
+        {
+          "id": "d1c9da19",
+          "role": "assistant",
+          "timestamp": "2026-11-10T18:18:02.904Z",
+          "source_text_sha256": "ede36b45dd9026da20421a4cf335e302ab0f36e835d3191fa21346fae79030e4",
+          "record_text_sha256": "ede36b45dd9026da20421a4cf335e302ab0f36e835d3191fa21346fae79030e4"
+        },
+        {
+          "id": "770db946",
+          "role": "assistant",
+          "timestamp": "2026-11-10T18:24:48.913Z",
+          "source_text_sha256": "b37c7f3a62851b4a907eeb8ef29922ce5f7423cfcd5e985d850776d6f10e1b20",
+          "record_text_sha256": "b37c7f3a62851b4a907eeb8ef29922ce5f7423cfcd5e985d850776d6f10e1b20"
+        },
+        {
+          "id": "0635c4f5",
+          "role": "assistant",
+          "timestamp": "2026-11-10T18:24:59.680Z",
+          "source_text_sha256": "297ffeefa915bb6ea057e4944d17e894a60ae5ba6e59a4e55b1a0920d65bf837",
+          "record_text_sha256": "297ffeefa915bb6ea057e4944d17e894a60ae5ba6e59a4e55b1a0920d65bf837"
+        }
+      ]
+    },
+    {
+      "file": "ai-interactions/phase-1/pi/07-presentation-build-and-validation.md",
+      "title": "Building and checking the midpoint presentation and offline explorer",
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "messages": [
+        {
+          "id": "f03c6fff",
+          "role": "user",
+          "timestamp": "2026-11-10T21:57:45.474Z",
+          "source_text_sha256": "01fb689b3954d9d71b2d639b31b3fe7ba7bd4d6ecfb439333c3a5404e16eef33",
+          "record_text_sha256": "01fb689b3954d9d71b2d639b31b3fe7ba7bd4d6ecfb439333c3a5404e16eef33"
+        },
+        {
+          "id": "b4ed614f",
+          "role": "assistant",
+          "timestamp": "2026-11-10T21:58:29.530Z",
+          "source_text_sha256": "5cf64b6d4f56dd9b04644a3ed83c156f8e1c4e7f9bf8aeb4713c9645f93a93b6",
+          "record_text_sha256": "5cf64b6d4f56dd9b04644a3ed83c156f8e1c4e7f9bf8aeb4713c9645f93a93b6"
+        },
+        {
+          "id": "4f3e0d0b",
+          "role": "user",
+          "timestamp": "2026-11-10T22:16:03.368Z",
+          "source_text_sha256": "fcf9a8d7d2d3398a16953758e220871eaa3e9dcf1fa24c4c5da894949cf82a8e",
+          "record_text_sha256": "fcf9a8d7d2d3398a16953758e220871eaa3e9dcf1fa24c4c5da894949cf82a8e"
+        },
+        {
+          "id": "0d66533b",
+          "role": "user",
+          "timestamp": "2026-11-10T22:16:38.928Z",
+          "source_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad",
+          "record_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad"
+        },
+        {
+          "id": "496c7a9c",
+          "role": "user",
+          "timestamp": "2026-11-10T22:17:08.495Z",
+          "source_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad",
+          "record_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad"
+        },
+        {
+          "id": "d0338038",
+          "role": "user",
+          "timestamp": "2026-11-10T22:19:10.902Z",
+          "source_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad",
+          "record_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad"
+        },
+        {
+          "id": "470e5a8e",
+          "role": "user",
+          "timestamp": "2026-11-10T22:19:22.632Z",
+          "source_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad",
+          "record_text_sha256": "e256ee8e7aff6957a781d8328f0f68e26996564c81fa458da59fbca2305138ad"
+        },
+        {
+          "id": "4bb66efd",
+          "role": "user",
+          "timestamp": "2026-11-10T22:21:46.923Z",
+          "source_text_sha256": "9425697fb9c98ad16de508cfbcf04670eb5526ed98b69456633503353e7dc8b9",
+          "record_text_sha256": "9425697fb9c98ad16de508cfbcf04670eb5526ed98b69456633503353e7dc8b9"
+        },
+        {
+          "id": "9cee29ac",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:22:09.975Z",
+          "source_text_sha256": "bdb9c23cde2d0827b7253a03ded6e002326f5307967b7b764096b9bfda11481d",
+          "record_text_sha256": "bdb9c23cde2d0827b7253a03ded6e002326f5307967b7b764096b9bfda11481d"
+        },
+        {
+          "id": "05981c75",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:31:11.938Z",
+          "source_text_sha256": "62d67431b85f28330c97577d31492398fbdb6ae975b4c29f473bfcf8c04521a8",
+          "record_text_sha256": "62d67431b85f28330c97577d31492398fbdb6ae975b4c29f473bfcf8c04521a8"
+        },
+        {
+          "id": "0d0447de",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:33:31.377Z",
+          "source_text_sha256": "6663ca1aea3b06a9fc8e0c94d68cbb3595beb65c48d69fd3003c8714290cf6ea",
+          "record_text_sha256": "6663ca1aea3b06a9fc8e0c94d68cbb3595beb65c48d69fd3003c8714290cf6ea"
+        },
+        {
+          "id": "be4f3869",
+          "role": "user",
+          "timestamp": "2026-11-10T22:35:04.103Z",
+          "source_text_sha256": "cc309171af6051b54b30b82105a7689fded8a0dd29d1ec871b1890c5fc77d928",
+          "record_text_sha256": "cc309171af6051b54b30b82105a7689fded8a0dd29d1ec871b1890c5fc77d928"
+        },
+        {
+          "id": "8f36367e",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:35:41.026Z",
+          "source_text_sha256": "58c9d13a2a5c31a19bfab776d69b3f03f0f69fcbb36ca740a089fada73549504",
+          "record_text_sha256": "58c9d13a2a5c31a19bfab776d69b3f03f0f69fcbb36ca740a089fada73549504"
+        },
+        {
+          "id": "35142fd2",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:42:11.928Z",
+          "source_text_sha256": "7be0bc21bb33fc38fcd0a94a4f100a55cec1659d8c9e564e54c96d56b7d357a0",
+          "record_text_sha256": "7be0bc21bb33fc38fcd0a94a4f100a55cec1659d8c9e564e54c96d56b7d357a0"
+        },
+        {
+          "id": "992bfbee",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:42:40.583Z",
+          "source_text_sha256": "f06b045f51a10770058ef23b9abfc5fb40b66889d45d382c14280f19a4f6b886",
+          "record_text_sha256": "f06b045f51a10770058ef23b9abfc5fb40b66889d45d382c14280f19a4f6b886"
+        },
+        {
+          "id": "b3690c5b",
+          "role": "user",
+          "timestamp": "2026-11-10T22:46:44.079Z",
+          "source_text_sha256": "7d88d9ffbd0e15ffda6e37e6e653d1b02e2e6422a2b16eb069113fc35720ad07",
+          "record_text_sha256": "7d88d9ffbd0e15ffda6e37e6e653d1b02e2e6422a2b16eb069113fc35720ad07"
+        },
+        {
+          "id": "eea4a533",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:47:10.808Z",
+          "source_text_sha256": "83eff6cca02d7df9c96b905e06bf83e809a4471076eb3a1a3c2d4208dfe4db78",
+          "record_text_sha256": "83eff6cca02d7df9c96b905e06bf83e809a4471076eb3a1a3c2d4208dfe4db78"
+        },
+        {
+          "id": "9014d531",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:55:12.668Z",
+          "source_text_sha256": "26da3ea9a6f414af284678bd15c0df8efdef57d65400bcc45fcda1f26531e95f",
+          "record_text_sha256": "26da3ea9a6f414af284678bd15c0df8efdef57d65400bcc45fcda1f26531e95f"
+        },
+        {
+          "id": "03b04a5b",
+          "role": "assistant",
+          "timestamp": "2026-11-10T22:58:09.757Z",
+          "source_text_sha256": "b694da524eb4f31750d0946292ce24e2b7d3d41f62e3b07b0db05bc365e8e688",
+          "record_text_sha256": "b694da524eb4f31750d0946292ce24e2b7d3d41f62e3b07b0db05bc365e8e688"
+        }
+      ]
+    }
+  ],
+  "editorial_changes": [
+    {
+      "source": "ChatGPT conversation `6af094a1-545c-83eb-819d-4ea759c6fa6d`, Suggest Experiments",
+      "node": "288ee766-5a5b-4483-b21c-ae2b805242cb",
+      "kind": "later-stage line omitted"
+    },
+    {
+      "source": "ChatGPT conversation `6af094a1-545c-83eb-819d-4ea759c6fa6d`, Suggest Experiments",
+      "node": "288ee766-5a5b-4483-b21c-ae2b805242cb",
+      "kind": "later-stage line omitted"
+    },
+    {
+      "source": "ChatGPT conversation `6af094a1-545c-83eb-819d-4ea759c6fa6d`, Suggest Experiments",
+      "node": "288ee766-5a5b-4483-b21c-ae2b805242cb",
+      "kind": "later-stage line omitted"
+    },
+    {
+      "source": "ChatGPT conversation `6af094a1-545c-83eb-819d-4ea759c6fa6d`, Suggest Experiments",
+      "node": "288ee766-5a5b-4483-b21c-ae2b805242cb",
+      "kind": "later-stage line omitted"
+    },
+    {
+      "source": "ChatGPT conversation `6af094a1-545c-83eb-819d-4ea759c6fa6d`, Suggest Experiments",
+      "node": "be568d75-8024-4779-a6c0-e66bbb645f00",
+      "kind": "later-stage line omitted"
+    },
+    {
+      "source": "ChatGPT conversation `6af28129-a810-83ed-974b-e21f7b37bd53`, Write Coding Agent Prompt",
+      "node": "bbb21ed6-3621-4952-b5ba-8dc26f69185e",
+      "kind": "profanity sanitized"
+    },
+    {
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "node": "0becf4d4",
+      "kind": "profanity sanitized"
+    }
+  ]
+}

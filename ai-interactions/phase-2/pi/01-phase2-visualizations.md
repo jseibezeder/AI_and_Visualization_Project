@@ -627,3 +627,27 @@ do the same for rotation/croping for LIME
 ````
 
 The assistant added signed 10×10 LIME comparisons for the original, rotated, and cropped images. The views share a coefficient scale within each model row and report held-out fit quality.
+
+## Prompt 35 · 2026-12-08T20:45:55.908Z
+
+````text
+what do you mean by clean image distance in this plot ## How do rotation and cropping change learned features?
+````
+
+The assistant explained that the denominator is the root-mean-square Euclidean distance between distinct unaugmented test images in the same model’s feature space at the same layer.
+
+## Prompt 36 · 2026-12-08T21:58:44.057Z
+
+````text
+ok the phase_2 file has some added code so do not delete this, now do linear probing on the various representions through layers and compare them with the data aug techniques, for each model a lineplot with 3 lines, one per setting and 4 points for the 4 layers as already done
+````
+
+The assistant appended layer-wise comparisons for clean, rotated, and cropped images, with a single clean-trained probe per layer and model. All existing notebook cells were preserved.
+
+## Prompt 37 · 2026-12-08T22:04:09.245Z
+
+````text
+above you did a plot for the clean image but with several classes, change this to a single plot with 3 curves, one for each model
+````
+
+The assistant replaced the clean-test class-specific panels with a single macro-recall plot containing one curve per model and a shared raw RGB starting point. The separate augmentation comparison was left unchanged.

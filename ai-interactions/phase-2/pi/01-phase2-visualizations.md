@@ -555,3 +555,75 @@ in the salency/LIME plot delete the kNN plot and also the code for it, additiona
 ````
 
 The assistant removed the kNN column and its validation-embedding code. The gallery now uses `GALLERY_NETWORKS` to choose and order rows, with fixed test images 135 (correct IG), 290 (IG misclassified as monocyte), and 1797 (platelet).
+
+## Prompt 26 · 2026-12-08T18:29:49.380Z
+
+````text
+in phase 2 can you do some visualizations reagard data augmentaion made in phase 1, so like how roation or size matter for prediction, do this at the very end
+````
+
+The assistant appended a comparison of saved Phase I clean, rotation, and crop predictions and a controlled study of quarter turns and crop sizes. Both plots compare accuracy and prediction changes versus the clean images for all three models.
+
+## Prompt 27 · 2026-12-08T18:32:53.826Z
+
+````text
+yes, we had these plots already in phase 1, but phase 2 is about looking into the model and analyizing why it behaves this way
+````
+
+The assistant replaced the accuracy comparisons with paired hidden-layer drift and a decomposition of IG-versus-rival margin changes through the actual classifier heads.
+
+## Prompt 28 · 2026-12-08T18:46:23.980Z
+
+````text
+what does the second plot say
+````
+
+The assistant explained how to read the margin decomposition and what differs between ViT and the ResNets.
+
+## Prompt 29 · 2026-12-08T18:48:42.530Z
+
+````text
+but thats still not fully what i wanted, can you come up with a salency map for the rotated and croped version for all in comparision ti the original image
+````
+
+The assistant added side-by-side input images and full-resolution saliency maps for the original, rotated, and cropped views of all three gallery examples, with one row per model and a shared saliency scale within each row.
+
+## Prompt 30 · 2026-12-08T18:54:54.521Z
+
+````text
+delete the What moves the classifier toward or away from immature granulocyte plot and the How far does the same image move in feature space? not all points are inside the image adjust the max accordingly
+````
+
+The assistant removed the classifier margin plot and its dedicated calculations. The feature-drift plot now uses a shared y-axis maximum set 15% above the largest point, with the legend below the panels.
+
+## Prompt 31 · 2026-12-08T18:57:05.716Z
+
+````text
+now in phase 2 write for all plots an interpretation
+````
+
+The assistant added or expanded interpretations for all eight plot groups in the Phase II notebook, with per-example notes for both saliency galleries. All code cells and saved outputs were verified unchanged.
+
+## Prompt 32 · 2026-12-08T18:59:32.543Z
+
+````text
+look ar the ai-interation folder the numbering is inconsistent
+````
+
+The assistant verified that the retained prompts were numbered 1–31 without gaps and continued from the current numbering without restoring deleted entries.
+
+## Prompt 33 · 2026-12-08T19:05:19.860Z
+
+````text
+is this true Patch embedding artifacts: The grid-like structures visible in your ViT saliency maps are consistent with its patch-based architecture. and if yes fix it for all plots with ViT salency maps
+````
+
+The assistant confirmed that the ViT uses 16×16 patches and applied labeled, display-only smoothing to its saliency maps in both galleries. The notebook keeps raw gradients and predictions unchanged.
+
+## Prompt 34 · 2026-12-08T19:09:42.023Z
+
+````text
+do the same for rotation/croping for LIME
+````
+
+The assistant added signed 10×10 LIME comparisons for the original, rotated, and cropped images. The views share a coefficient scale within each model row and report held-out fit quality.

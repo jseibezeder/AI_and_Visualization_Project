@@ -539,3 +539,19 @@ delete the Signed deletion and insertion curves section
 ````
 
 The assistant removed the section, its code, and its saved figures and table. The other 18 saved outputs were retained.
+
+## Prompt 24 · 2026-12-07T08:31:26.730Z
+
+````text
+make the tsne animation more compact, they are too big currently/too much white space
+````
+
+The assistant reduced the size and margins of all three animated charts and tightened the plot bounds without changing point coordinates, layer controls, or animation timing.
+
+## Prompt 25 · 2026-12-08T17:59:45.081Z
+
+````text
+in the salency/LIME plot delete the kNN plot and also the code for it, additional there should be an option to define in a list what networks shoule be shown, so if ["resnet18", "resnet50", "Vit"] each plot has 3 rows. Further, there should be less plots, just one good case, one bad case, and keep TEST 1797 sample
+````
+
+The assistant removed the kNN column and its validation-embedding code. The gallery now uses `GALLERY_NETWORKS` to choose and order rows, with fixed test images 135 (correct IG), 290 (IG misclassified as monocyte), and 1797 (platelet).

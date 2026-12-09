@@ -38,18 +38,8 @@ We observed that the AI-assisted analysis results in a lot of hard to read and i
 
 From this experiment, it that AI and Coding Agents can be used especially for fast prototyping, while the final decision of what experiment and visualization is worthwhile keeping can, at the current moment in time, not be delegated to GenAI if insightful results are wished for.
 
-## Additional prompt examples
 
-Choosing the confidence-analysis direction ([conversation](ai-interactions/phase-1/chatgpt/02-confidence-and-high-confidence-errors.md)):
+## Comparison of the Gen-AI and no AI group
+When comparing our work we noticed that the AI group approached the problem as generating as much data/information representation as possible and sieving through the data to pick meaningful representations of the available data, while the group without generative AI worked more deliberately, first investigating the dataset to find relevant directions before jumping into the model. Overall the AI group applied the same research as the non AI group, with a greater scope in e.g. tested data augmentation methods. However, during conversing about the first phase an interesting investigation about the mean image for each class sparked an idea the AI group investigated further. Finding similarities and close examples between highly confident confused classes. The experience showed that while AI meaningfully accelerates development and investigation, some ideas are still sparked by conversing with other human researchers and extending on their ideas. 
 
-> we want to do confidence analysis which methods fit the dataset and task at hand
 
-Questioning redundant visualizations ([conversation](ai-interactions/phase-1/pi/03-error-analysis-and-scope.md)):
-
-> would you say the 4 different plots for stability analysis contribute something or are they just repackaging the same information?
-
-Questioning the reliability of the PCA decision regions ([conversation](ai-interactions/phase-1/pi/04-visualization-and-pca-checks.md)):
-
-> hm sad i really like the pca plot with the decision boundaries but it seems to be very unreliable...
-
-The [interaction records](ai-interactions/README.md) contain the prompts and assistant replies, including the brainstorming and presentation meta-prompting examples quoted above.

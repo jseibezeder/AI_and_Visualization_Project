@@ -101,6 +101,10 @@ Both groups investigated model behavior in Phase I and model internals in Phase 
 
 Both groups share the dataset, model checkpoints and prediction caches at the repository root.
 
+### Presentation
+
+The final presentation can be found in the [presentation pdf](presentation.pdf).
+
 ## GenAI documentation
 
 - [Phase I reflection](ai_reflection_midpoint.md)

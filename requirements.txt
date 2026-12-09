@@ -5,4 +5,5 @@ transformers>=4.45,<5
 Pillow>=10,<13
 safetensors>=0.4,<1
 matplotlib>=3.9,<4
+scikit-learn>=1.5,<2
 jupyterlab>=4,<5

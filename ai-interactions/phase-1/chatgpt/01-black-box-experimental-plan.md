@@ -142,9 +142,6 @@ For a blood cell, you can compare whether the two models are most sensitive to t
 There are also established model-agnostic methods:
 
 - <Link url="https://arxiv.org/abs/1806.07421" title="RISE"/> constructs importance maps using randomly masked inputs and model probabilities.
-- <Link url="https://arxiv.org/abs/1602.04938" title="LIME"/> perturbs image regions and fits a simpler local model to approximate the classifier's behavior.
-
-Both are compatible with black-box access. <Cite refs={["turn962679academia37","turn499882search0"]}/>
 
 I would compare occlusion maps side by side for the same image, particularly where the models disagree.
 

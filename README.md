@@ -18,9 +18,12 @@ Run the notebooks from the repository root in this order:
    approximate-region study follow the conclusions as supplements.
 3. [03_robustness.ipynb](03_robustness.ipynb) shows label-change rates and
    accuracy across the full TEST set under each transformation.
+4. [04_pixel_pca.ipynb](04_pixel_pca.ipynb) is an optional black-box pixel-PCA
+   slice with the HC errors marked for each model. Rerunning it queries the frozen
+   models; saved figures can be read without running it.
 
-[RESULTS.md](RESULTS.md) summarizes findings and limitations. The notebooks read
-saved binary results without training or new inference. The
+[RESULTS.md](RESULTS.md) summarizes findings and limitations. The first three
+notebooks read saved binary results without training or new inference. The
 [offline transformation explorer](visualizations/transformation_explorer.html)
 needs no model server.
 
@@ -41,7 +44,7 @@ jupyter lab
 ```
 
 Select the environment's Python kernel. Use Python 3.10 or later with a supported
-PyTorch build. CUDA is optional, and the default notebook runs do not use it.
+PyTorch build. CUDA is optional; the first three notebooks do not use it.
 You do not need the archived checkpoints to run the current notebooks.
 
 ## Repository layout
@@ -50,9 +53,10 @@ You do not need the archived checkpoints to run the current notebooks.
 01_baseline.ipynb
 02_model_behavior.ipynb
 03_robustness.ipynb
+04_pixel_pca.ipynb               # Optional black-box PCA slice
 RESULTS.md
 visualizations/                 # Offline transformation explorer
-predictions/                    # Eight NPZ caches for the current notebooks
+predictions/                    # Binary prediction and analysis caches
 weights_bloodmnist/              # Two active CNN checkpoints
 models/                         # Shared model code, local ViT and attribution
 data/                           # Original dataset, class order and licenses

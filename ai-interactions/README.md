@@ -11,7 +11,7 @@ The endpoint is the completion of `presentation_view_2.ipynb` at 22:58:09 UTC on
 - ChatGPT records use the native conversation export.
 - Pi records pair project-related user turns with their assistant text replies. Routine unrelated exchanges, tool payloads and private reasoning are not rendered.
 - Message IDs and UTC timestamps identify each exchange. `phase-1/sources.json` records source IDs, message hashes and editorial changes.
-- Slurs and profanity are replaced with `[insult removed]` or `[expletive removed]`. Recommendations for a later project stage are marked where omitted. Other wording, including informal phrasing, is retained.
+- Slurs and profanity are replaced with `[insult removed]` or `[expletive removed]`. Recommendations for a later project stage and explicitly excluded method suggestions are omitted; editorial changes are recorded in the provenance manifest. Other wording, including informal phrasing, is retained.
 - Intermediate counts and interpretations are historical. The final analysis notebooks, not early chat replies, are the reference for reported findings.
 
 ## ChatGPT

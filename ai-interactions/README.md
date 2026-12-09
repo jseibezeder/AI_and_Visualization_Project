@@ -4,7 +4,7 @@ AI-aided pair: Viktor Szolga (K12219271) and Tobias Halmdienst (k12215223).
 
 These records document the important ChatGPT and Pi exchanges used in the BloodMNIST investigation, from experimental planning through the finished midpoint presentation. They contain actual user messages and assistant replies, rather than a list of example prompts.
 
-The endpoint is the completion of `presentation_view_2.ipynb` at 22:58:09 UTC on 10 November 2026 (`907221f`). Later follow-ups and conversations about preparing these records are outside this collection.
+The original collection ends with the completion of `presentation_view_2.ipynb` at 22:58:09 UTC on 10 November 2026 (`907221f`). The separately identified supplement below records a later Phase I follow-up at the user's request.
 
 ## Reading the records
 
@@ -33,5 +33,6 @@ The endpoint is the completion of `presentation_view_2.ipynb` at 22:58:09 UTC on
 - [Targeted hypotheses, exploratory tools and class-confusion analysis](phase-1/pi/05-hypotheses-and-class-confusion.md)
 - [Finalizing the analysis, organizing notebooks and improving readability](phase-1/pi/06-finalization-and-readability.md)
 - [Building and checking the midpoint presentation and offline explorer](phase-1/pi/07-presentation-build-and-validation.md)
+- [Later supplement: non-AI team comparison and class summaries](phase-1/pi/08-non-ai-team-class-comparison.md)
 
 The reflection is in [`ai_reflection_midpoint.md`](../ai_reflection_midpoint.md).

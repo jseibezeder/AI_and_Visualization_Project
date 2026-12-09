@@ -2382,5 +2382,42 @@
       "node": "82734c1e-c9d6-4472-a186-d36256e8c3b4",
       "kind": "out-of-scope method suggestion and associated compatibility sentence omitted at user's request"
     }
+  ],
+  "later_supplements": [
+    {
+      "file": "ai-interactions/phase-1/pi/08-non-ai-team-class-comparison.md",
+      "title": "Non-AI team comparison and class summaries",
+      "source": "Pi session `2026-11-08T15-35-04-734Z_01a1bbcc-831d-7606-b8b9-39e0f088b856`",
+      "messages": [
+        {
+          "id": "7836767f",
+          "role": "user",
+          "timestamp": "2026-12-09T13:30:09.342Z",
+          "source_text_sha256": "d9cb6a9b7f6825b63007e2aa73f0b9c35b0604280c0001e9c930d10219cddf2f",
+          "record_text_sha256": "d9cb6a9b7f6825b63007e2aa73f0b9c35b0604280c0001e9c930d10219cddf2f"
+        },
+        {
+          "id": "b7504791",
+          "role": "assistant",
+          "timestamp": "2026-12-09T13:30:16.894Z",
+          "source_text_sha256": "7a1a37f8fc0f315ffeedf33ad10cc75af8d79edff753e26e52a2b6c770292230",
+          "record_text_sha256": "7a1a37f8fc0f315ffeedf33ad10cc75af8d79edff753e26e52a2b6c770292230"
+        },
+        {
+          "id": "5ee6393c",
+          "role": "user",
+          "timestamp": "2026-12-09T13:31:10.246Z",
+          "source_text_sha256": "d55f85106ab7ead1c8b9a85718fb9cab35685ded8af27d1ac756afb018a84f84",
+          "record_text_sha256": "d55f85106ab7ead1c8b9a85718fb9cab35685ded8af27d1ac756afb018a84f84"
+        },
+        {
+          "id": "f143fea0",
+          "role": "user",
+          "timestamp": "2026-12-09T13:31:18.922Z",
+          "source_text_sha256": "f412790a1c373db5bf6c7af0ae13c49339149d6133dfcebd4593d611a36ae7e4",
+          "record_text_sha256": "f412790a1c373db5bf6c7af0ae13c49339149d6133dfcebd4593d611a36ae7e4"
+        }
+      ]
+    }
   ]
 }

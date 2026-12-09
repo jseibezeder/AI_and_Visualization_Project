@@ -4,20 +4,20 @@
         {
             "first_name": "Theresa",
             "last_name": "König",
-            "workload": 0.283
+            "workload": 0.25
         },
         {
             "first_name": "Viktor",
             "last_name": "Szolga",
-            "workload": 0.283
+            "workload": 0.25
         },{
             "first_name": "Tobias",
             "last_name": "Halmdienst",
-            "workload": 0.15
+            "workload": 0.25
         },{
             "first_name": "Jakob",
             "last_name": "Seibezeder",
-            "workload": 0.283
+            "workload": 0.25
         }
     ]
 } 

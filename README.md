@@ -9,16 +9,14 @@ A project for **UE AI and Visualization**. We use visualization to compare three
 
 ## Repository guide: code by phase and pair
 
-The pairs switched roles between phases. Both analyzed model behavior in Phase I and investigated what the models learned in Phase II.
+Both groups analyzed model behavior in Phase I and investigated what the models learned in Phase II. They switched GenAI roles between phases. Their code is organized by group on `main`.
 
-| Phase | Pair and workflow | Analysis code |
+| Group | Phase I · Model behavior | Phase II · Model internals |
 | --- | --- | --- |
-| **I · Model behavior** | **AI-aided:** Viktor Szolga (K12219271) and Tobias Halmdienst (K12215223) | On `HeuVik2`: [baseline](https://github.com/jseibezeder/AI_and_Visualization_Project/blob/HeuVik2/01_baseline.ipynb), [model behavior](https://github.com/jseibezeder/AI_and_Visualization_Project/blob/HeuVik2/02_model_behavior.ipynb), and [robustness](https://github.com/jseibezeder/AI_and_Visualization_Project/blob/HeuVik2/03_robustness.ipynb) notebooks. |
-| **I · Model behavior** | **Human-only:** Theresa König (K12105472) and Jakob Seibezeder (K12208532) | [`visualization/phase1_visuals.ipynb`](visualization/phase1_visuals.ipynb): clean and augmented predictions, class-level errors, and labeled test examples. |
-| **II · Model internals** | **Human-only:** Viktor Szolga and Tobias Halmdienst | On `HeuVikPhase2`: [exploratory analysis notebook](https://github.com/jseibezeder/AI_and_Visualization_Project/blob/HeuVikPhase2/exloratory_analysis.ipynb), including attribution and decision boundaries. |
-| **II · Model internals** | **AI-aided:** Theresa König and Jakob Seibezeder | [`visualization/phase2_visuals.ipynb`](visualization/phase2_visuals.ipynb): attribution under augmentation, linear probes, CKA, and layer-wise t-SNE. See also the [supplementary findings](suppl.md). |
+| **[Group 1](group1/):** Theresa König (K12105472) and Jakob Seibezeder (K12208532) | **Human-only.** [Prediction analysis](group1/phase1_visuals.ipynb): clean and augmented predictions, class-level errors, and labeled examples. | **AI-aided.** [Model analysis](group1/phase2_visuals.ipynb): attribution under augmentation, linear probes, CKA, and layer-wise t-SNE. See the [supplementary findings](suppl.md). |
+| **[Group 2](group2/):** Viktor Szolga (K12219271) and Tobias Halmdienst (K12215223) | **AI-aided.** [`group2/Phase1/`](group2/Phase1/): [baseline](group2/Phase1/01_baseline.ipynb), [model behavior](group2/Phase1/02_model_behavior.ipynb), and [robustness](group2/Phase1/03_robustness.ipynb). | **Human-only.** [Exploratory analysis](group2/Phase2/exploratory_analysis.ipynb): attribution, decision boundaries, and representations. |
 
-Relevant results from both pairs will be consolidated on **`main`**. The branch links identify where those notebooks live before consolidation.
+The dataset, model files, and prediction caches are shared at the repository root.
 
 ## GenAI documentation
 
@@ -30,16 +28,14 @@ The [`ai-interactions/` index](ai-interactions/README.md) links to the records b
 ## Data, models, and running the notebooks
 
 - [BloodMNIST](data/README.md) contains **17,092** RGB images at **28×28** pixels, across eight classes. We use the official train/validation/test splits (11,959 / 1,712 / 3,421 images).
-- The notebooks under `visualization/` use the [ResNet architecture](models/resnets/models.py) with [local 28×28 checkpoints](weights_bloodmnist/) and the [ViT processor](models/vit/) with 224×224 inputs. All three models use the same label order. See the other pair's linked notebooks for their checkpoint and preprocessing settings.
-- The [prediction CSVs](predictions/) contain saved test predictions for clean, rotated, and cropped images. [The inference notebook](visualization/preds.ipynb) shows how the augmentation predictions were generated.
+- The [local checkpoints](weights_bloodmnist/) include separate 28×28 and 224×224 ResNet-18 models. Group 1 uses the 28×28 ResNets; Group 2 uses 224×224 ResNet-18 and 28×28 ResNet-50. The [local ViT processor](models/vit/) uses 224×224 inputs. All models share the same label order.
+- The [prediction directory](predictions/) contains Group 1's CSVs and Group 2's NPZ caches. Group 1's [inference notebook](group1/preds.ipynb) shows how the augmentation predictions were generated.
 
-To rerun the analysis, install the dependencies and start Jupyter from `visualization/`:
+Install the dependencies and start JupyterLab from the repository root, then open a notebook from the group folders above:
 
 ```sh
 python -m pip install -r requirements.txt
-python -m pip install jupyter pandas scikit-learn lime
-cd visualization
-jupyter notebook
+jupyter lab
 ```
 
 Saved figures can be inspected without recomputing them. Interactive t-SNE needs a Plotly-capable viewer. Some aggregate LIME figures are saved as explicitly labeled previews; running LIME on the full test set is substantially slower.

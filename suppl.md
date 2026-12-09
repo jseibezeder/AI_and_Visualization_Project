@@ -7,7 +7,7 @@ First, we investigated how the representation of the image changes throughout th
 ![alt text](imgs/image1.png)
 We find that the prediction accuracy increases throughout the layers and each layer adds to better recall. The most significant accuracy increase already happens after a single layer.
 
-In our second approach, we use T-SNE to downproject the representation to investigate the formation of clusters. For the sake of demonstration, we proceed to show only the flow through Vision Transformer, the other models can be found in our [code files](visualization/phase2_visuals.ipynb). 
+In our second approach, we use T-SNE to downproject the representation to investigate the formation of clusters. For the sake of demonstration, we proceed to show only the flow through Vision Transformer, the other models can be found in our [Group 1 Phase II notebook](group1/phase2_visuals.ipynb). 
 ![alt text](imgs/image2.png)
 
 This nicely shows how the classes are separated into clusters, however we find some points that are still assigned to the wrong cluster, leading to misclassifications. Immature Granulocytes (class 3, color purple) was the most misclassified class, which we also found in our analysis of Phase 1. When we investigate this class in the T-SNE plot, we see that purple points are scattered across all clusters in earlier layers and only form a separable cluster in later layers. This confirms that this class is hard to distinguish, aligning with our results from Phase 1.

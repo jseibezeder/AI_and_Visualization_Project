@@ -1,7 +1,7 @@
 # Archived material
 
 This folder contains historical analysis and paused development—not additional
-current results. Start with the three numbered notebooks in the repository root.
+current results. Start with the three numbered notebooks in [`group2/Phase1/`](../).
 Nothing was deleted or numerically changed by the reorganization.
 
 | Location | Contents |
@@ -19,7 +19,7 @@ Nothing was deleted or numerically changed by the reorganization.
 The history preserves old code and claims as a record, not as one executable
 pipeline. Earlier sections can contain superseded findings, train/validation jobs,
 expensive model queries and filenames from before folder cleanup. Do not Run All.
-Start a selected replay from the repository root, install `archived/requirements.txt`
+Start a selected replay from the repository root, install `group2/Phase1/archived/requirements.txt`
 and read the section's cohort/provenance first.
 
 Relocations of historical input paths:

@@ -775,3 +775,11 @@ also skip ther intermediate acption block 3 -_ block 6, just write the next bloc
 ````
 
 The assistant exported `imgs/vit_tsne_animation_next_block.mp4`. During each transition, the caption and highlighted tab show only the upcoming stage.
+
+## Prompt 53 · 2026-12-09T16:06:26.760Z
+
+````text
+know seperate the groups, group 1 just worked in teh visualizations folder, make a folder group1 where you move anything into it, and grou2 worked with the folder Phase 1 and phase 2 was the file exploratory_analysis.ipynb, pixel_pca file can be deleted, groupe 1 was first human only the nai aided nad group 2 was vice versa, updated the README to mention this and where the code can be found
+````
+
+The assistant moved the notebooks into group folders, updated the README with each group's role in each phase, and verified setup from the new paths.

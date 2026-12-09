@@ -7,8 +7,6 @@
 
 These records document the important ChatGPT and Pi exchanges used in the BloodMNIST investigation, from experimental planning through the finished midpoint presentation. They contain actual user messages and assistant replies, rather than a list of example prompts.
 
-The endpoint is the completion of `presentation_view_2.ipynb` at 22:58:09 UTC on 10 November 2026 (`907221f`). Later follow-ups and conversations about preparing these records are outside this collection.
-
 ## Reading the records
 
 - ChatGPT records use the native conversation export.
@@ -37,4 +35,4 @@ The endpoint is the completion of `presentation_view_2.ipynb` at 22:58:09 UTC on
 - [Finalizing the analysis, organizing notebooks and improving readability](phase-1/pi/06-finalization-and-readability.md)
 - [Building and checking the midpoint presentation and offline explorer](phase-1/pi/07-presentation-build-and-validation.md)
 
-The reflection is in [`ai_reflection_midpoint.md`](../ai_reflection_midpoint.md).
+The reflection is in [`ai_reflection_midpoint.md`](../ai_reflection_midpoint.md) and [`ai_reflection_final.md`](../ai_reflection_final.md).
